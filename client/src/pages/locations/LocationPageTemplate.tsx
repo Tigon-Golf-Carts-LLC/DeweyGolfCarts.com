@@ -154,7 +154,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                        <p className="text-gray-600">info@deweygolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -168,7 +168,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Delaware</p>
+                        <p className="text-gray-600">{name} & Sussex County</p>
                       </div>
                     </div>
                   </div>
@@ -216,7 +216,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Delaware</p>
+                          <p className="text-gray-600">All Sussex County Delaware</p>
                         </div>
                       </div>
                     </div>
@@ -233,7 +233,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Delaware Golf Carts Service Area`}
+                  title={`Map of ${name}, Delaware - Dewey Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -247,8 +247,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Delaware.
+              Contact Dewey Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all Sussex County Delaware.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">

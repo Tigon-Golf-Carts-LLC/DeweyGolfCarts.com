@@ -27,6 +27,7 @@ import FinancingPage from "@/pages/FinancingPage";
 import NewCastleCountyPage from "@/pages/counties/NewCastleCountyPage";
 import KentCountyPage from "@/pages/counties/KentCountyPage";
 import SussexCountyPage from "@/pages/counties/SussexCountyPage";
+import SussexCountyTownPage from "@/pages/counties/SussexCountyTownPage";
 
 // New Castle County Location Pages
 import {
@@ -168,7 +169,8 @@ export default function App() {
             {/* Delaware County Pages */}
             <Route path="/new-castle-county-golf-carts" component={NewCastleCountyPage} />
             <Route path="/kent-county-golf-carts" component={KentCountyPage} />
-            <Route path="/sussex-county-golf-carts" component={SussexCountyPage} />
+            <Route path="/sussex-county-delaware" component={SussexCountyPage} />
+            <Route path="/sussex-county/:townSlug" component={SussexCountyTownPage} />
 
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />

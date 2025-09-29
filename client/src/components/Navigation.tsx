@@ -9,6 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { SUSSEX_COUNTY_MUNICIPALITIES } from "@/data/sussexCountyMunicipalities";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -67,28 +68,26 @@ export default function Navigation() {
                 </Link>
               ))}
               
-              {/* Counties Dropdown */}
+              {/* Sussex County Dropdown */}
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  Counties
+                  Sussex County
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
-                <DropdownMenuContent align="end">
+                <DropdownMenuContent align="end" className="max-h-80 overflow-y-auto">
                   <DropdownMenuItem asChild>
-                    <Link href="/new-castle-county-golf-carts" className="w-full">
-                      New Castle County
+                    <Link href="/sussex-county-delaware" className="w-full font-semibold">
+                      Sussex County Overview
                     </Link>
                   </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link href="/kent-county-golf-carts" className="w-full">
-                      Kent County
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link href="/sussex-county-delaware" className="w-full">
-                      Sussex County
-                    </Link>
-                  </DropdownMenuItem>
+                  <div className="border-t my-1"></div>
+                  {SUSSEX_COUNTY_MUNICIPALITIES.sort((a, b) => a.name.localeCompare(b.name)).map((municipality) => (
+                    <DropdownMenuItem key={municipality.slug} asChild>
+                      <Link href={municipality.url} className="w-full">
+                        {municipality.name}
+                      </Link>
+                    </DropdownMenuItem>
+                  ))}
                 </DropdownMenuContent>
               </DropdownMenu>
               
@@ -153,32 +152,30 @@ export default function Navigation() {
                     </Link>
                   ))}
                   
-                  {/* Mobile Counties Section */}
+                  {/* Mobile Sussex County Section */}
                   <div className="border-t pt-4">
                     <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      Counties
+                      Sussex County Locations
                     </div>
                     <Link
-                      href="/new-castle-county-golf-carts"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      New Castle County
-                    </Link>
-                    <Link
-                      href="/kent-county-golf-carts"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Kent County
-                    </Link>
-                    <Link
                       href="/sussex-county-delaware"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                      className="block px-3 py-2 text-base font-semibold text-gray-900 hover:text-gray-700"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Sussex County
+                      Sussex County Overview
                     </Link>
+                    <div className="max-h-60 overflow-y-auto">
+                      {SUSSEX_COUNTY_MUNICIPALITIES.sort((a, b) => a.name.localeCompare(b.name)).map((municipality) => (
+                        <Link
+                          key={municipality.slug}
+                          href={municipality.url}
+                          className="block px-3 py-2 text-sm font-medium text-gray-600 hover:text-gray-900"
+                          onClick={() => setIsMobileMenuOpen(false)}
+                        >
+                          {municipality.name}
+                        </Link>
+                      ))}
+                    </div>
                   </div>
                   
                   {/* Mobile About Section */}
