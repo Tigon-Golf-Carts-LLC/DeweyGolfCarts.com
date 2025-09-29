@@ -201,11 +201,11 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Lackawanna County Golf Carts PA"
-        description="Rent premium golf carts in Lackawanna County, PA. Daily, weekly, and monthly rental options available with full insurance and delivery service."
-        keywords="golf cart rental, Lackawanna County rentals, golf cart hire, Pennsylvania golf cart rental"
-        canonicalUrl="https://lackawannagolfcarts.com/rentals"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        autoGenerate={true}
+        pageType="service"
+        pageName="rentals"
+        h1Text="Golf Cart Rentals in Sussex County Delaware"
+        canonicalUrl="https://deweygolfcarts.com/rentals"
         ogType="website"
       />
 
@@ -214,10 +214,10 @@ export default function RentalsPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("rentals")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Golf Cart Rentals in Lackawanna County
+              Golf Cart Rentals in Sussex County Delaware
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Rent premium electric golf carts throughout Lackawanna County, Pennsylvania. Perfect for events, vacations, and special occasions.
+              Rent premium electric golf carts throughout Sussex County Delaware. Perfect for beach vacations, events, and exploring all 25 municipalities from Dewey Beach to Georgetown.
             </p>
             <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -232,7 +232,7 @@ export default function RentalsPage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-8 text-gray-900">
-                Why Choose Lackawanna County Golf Cart Rentals?
+                Why Choose Dewey Golf Carts Rentals?
               </h2>
             </div>
 
@@ -278,7 +278,7 @@ export default function RentalsPage() {
               Need Help Choosing?
             </h2>
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
-              Our friendly team is here to help you select the perfect golf cart rental for your needs. Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
+              Our friendly Sussex County team is here to help you select the perfect golf cart rental for your beach vacation or special event. Whether exploring Dewey Beach, Rehoboth Beach, or any of our 25 municipalities, we have the right cart at the right price.
             </p>
             <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

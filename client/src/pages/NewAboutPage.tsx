@@ -76,12 +76,12 @@ export default function NewAboutPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat overflow-hidden" style={getHeroBackgroundStyle("about")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Delaware Golf Carts
+              About Dewey Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Delaware's premier destination for premium golf carts, 
-              exceptional service, and unmatched customer care. Serving all municipalities 
-              across New Castle, Kent, and Sussex Counties with pride and professionalism.
+              Since 2008, we've been Sussex County Delaware's premier destination for premium electric golf carts, 
+              exceptional service, and unmatched customer care. Serving all 25 Sussex County municipalities 
+              from Dewey Beach to Bethany Beach with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -106,45 +106,45 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Delaware, Delaware Golf Carts began with a simple mission: 
-                    to provide high-quality golf carts and exceptional service to customers throughout all 
-                    of Delaware's three counties and diverse communities.
+                    Founded in 2008 in Dewey Beach, Delaware, Dewey Golf Carts began with a simple mission: 
+                    to provide high-quality electric golf carts and exceptional service to customers throughout 
+                    Sussex County's vibrant beach communities and inland municipalities.
                   </p>
                   <p>
-                    Delaware stands as a unique state with just three counties, encompassing 
-                    everything from Wilmington's urban energy in New Castle County to Dover's political center in Kent County, and from the 
-                    famous resort communities of Rehoboth Beach and Bethany Beach to historic towns like Lewes and New Castle.
+                    Sussex County stands as Delaware's coastal paradise, encompassing 
+                    everything from the famous resort communities of Rehoboth Beach, Dewey Beach, and Bethany Beach to historic towns like Lewes, 
+                    Georgetown, and Seaford. Our county is home to pristine beaches, championship golf courses, and charming communities.
                   </p>
                   <p>
-                    Delaware holds a special place in American history as the "First State" to ratify the Constitution, with communities like Lewes being 
-                    the "First Town in the First State." Today, Delaware is equally 
-                    renowned for its pristine beaches, championship golf courses, beautiful communities from Wilmington to the coast, and thriving businesses that appreciate 
-                    premium recreational vehicles.
+                    Sussex County holds a special place as Delaware's gateway to the Atlantic, with Lewes being 
+                    the "First Town in the First State." Today, Sussex County is equally 
+                    renowned for its pristine beaches, world-class golf courses, beautiful coastal and inland communities, and thriving businesses that appreciate 
+                    premium electric recreational vehicles.
                   </p>
                   <p>
-                    With Delaware's excellent highway system including I-95, Route 1, and Route 13, 
-                    and the state's beautiful coastal and inland communities from Wilmington to Rehoboth Beach, Delaware attracts residents and visitors who 
+                    With Sussex County's excellent transportation network including Route 1, Route 9, and the scenic Coastal Highway, 
+                    our beautiful coastal and inland communities from Dewey Beach to Georgetown attract residents and visitors who 
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
-                    From the beach towns of Dewey Beach and Ocean View to the urban centers of Wilmington and Dover, we proudly serve all 
-                    Delaware municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
-                    less than the finest quality and service throughout the First State.
+                    From the beach communities of Dewey Beach, Rehoboth Beach, and Ocean View to the inland towns of Georgetown, Milford, and Seaford, we proudly serve all 
+                    25 Sussex County municipalities with premium EVOLUTION and DENAGO electric golf carts, understanding that our customers expect nothing 
+                    less than the finest quality and service throughout Delaware's premier coastal county.
                   </p>
                 </div>
 
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Delaware</div>
+                    <div className="text-2xl font-bold text-theme-orange">17+</div>
+                    <div className="text-sm text-gray-600">Years Serving Sussex County</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">1000+</div>
+                    <div className="text-2xl font-bold text-theme-orange">1500+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">{DELAWARE_MUNICIPALITIES_LIST.length}</div>
-                    <div className="text-sm text-gray-600">Municipalities Served</div>
+                    <div className="text-2xl font-bold text-theme-orange">25</div>
+                    <div className="text-sm text-gray-600">Sussex County Municipalities</div>
                   </div>
                 </div>
               </div>
@@ -163,13 +163,13 @@ export default function NewAboutPage() {
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Delaware Golf Carts Service</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Dewey Golf Carts Service</h3>
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
-                      <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Delaware counties</p>
+                      <h4 className="font-semibold text-theme-orange">Dewey Golf Carts</h4>
+                      <p className="text-gray-600">Serving all Sussex County Delaware</p>
                       <p className="text-gray-700">1-844-844-6638</p>
-                      <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                      <p className="text-gray-600">info@deweygolfcarts.com</p>
                     </div>
                   </div>
                 </div>
@@ -296,7 +296,7 @@ export default function NewAboutPage() {
         <section className="py-16 bg-theme-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
-              Ready to Experience the Rehoboth Golf Carts Difference?
+              Ready to Experience the Dewey Golf Carts Difference?
             </h2>
             <p className="text-xl mb-8">
               Join thousands of satisfied customers who trust us for their golf cart needs.
@@ -337,7 +337,7 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@lackawannagolfcarts.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@deweygolfcarts.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>
@@ -362,7 +362,7 @@ export default function NewAboutPage() {
                   <CardTitle>Service Area</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600">All 24 Luzerne County municipalities plus delivery service</p>
+                  <p className="text-gray-600">All 25 Sussex County municipalities plus delivery service</p>
                 </CardContent>
               </Card>
             </div>
