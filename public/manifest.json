@@ -1,7 +1,7 @@
 {
-  "name": "Delaware Golf Carts",
-  "short_name": "Delaware Golf Carts",
-  "description": "Delaware's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals statewide.",
+  "name": "Dewey Golf Carts",
+  "short_name": "Dewey Golf Carts",
+  "description": "Sussex County Delaware's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -13,34 +13,34 @@
   
   "icons": [
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "sizes": "144x144",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "sizes": "72x72",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "sizes": "48x48",
       "type": "image/png"
     }
@@ -54,7 +54,7 @@
       "url": "/inventory",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
           "sizes": "96x96"
         }
       ]
@@ -66,7 +66,7 @@
       "url": "/showroom",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
           "sizes": "96x96"
         }
       ]
@@ -78,7 +78,7 @@
       "url": "/rentals",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
           "sizes": "96x96"
         }
       ]
@@ -90,7 +90,7 @@
       "url": "/contact",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
           "sizes": "96x96"
         }
       ]
@@ -118,8 +118,8 @@
   },
   
   "scope_extensions": [
-    {"origin": "https://www.rehobothgolfcarts.com"},
-    {"origin": "https://rehobothgolfcarts.com"}
+    {"origin": "https://www.deweygolfcarts.com"},
+    {"origin": "https://deweygolfcarts.com"}
   ],
   
   "protocol_handlers": [
@@ -145,7 +145,7 @@
       "sizes": "1920x1080",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Delaware Golf Carts Showroom"
+      "label": "Dewey Golf Carts Sussex County Delaware Showroom"
     },
     {
       "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_BmkjJPKgRKmt_qykvK10yQ_qUKFPYosR52Nhi9vhPGJ5A_1755541056711.jpeg",

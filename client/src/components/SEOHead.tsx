@@ -56,7 +56,7 @@ export default function SEOHead({
   const title = finalSEO?.title || legacyTitle || "Delaware Golf Carts - Premier Electric Golf Cart Dealership";
   const description = finalSEO?.description || legacyDescription || "Discover premium electric golf carts from Delaware's premier dealership with expert sales, service, and rentals statewide. Call 1-844-844-6638.";
   const keywords = finalSEO?.keywords || legacyKeywords || "golf carts Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals";
-  const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+  const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
   const ogImageWidth = finalSEO?.ogImageWidth || 1200;
   const ogImageHeight = finalSEO?.ogImageHeight || 630;
   useEffect(() => {
@@ -101,23 +101,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingFavicon.setAttribute("href", "/attached_assets/DEWEY GOLF CARTS_1759158944726.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      favicon.href = "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/DEWEY GOLF CARTS_1759158944726.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      appleIcon.href = "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -137,10 +137,10 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://delawaregolfcarts.com${ogImage}`);
+    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://deweygolfcarts.com${ogImage}`);
     updateOGTag("og:image:width", ogImageWidth.toString());
     updateOGTag("og:image:height", ogImageHeight.toString());
-    updateOGTag("og:site_name", "Delaware Golf Carts");
+    updateOGTag("og:site_name", "Dewey Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -162,16 +162,16 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://delawaregolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@delawaregolfcarts");
-    updateTwitterTag("twitter:creator", "@delawaregolfcarts");
+    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://deweygolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@deweygolfcarts");
+    updateTwitterTag("twitter:creator", "@deweygolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Delaware Golf Carts - ${townName}`,
+        "name": `Dewey Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -180,10 +180,10 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@delawaregolfcarts.com",
+        "email": "info@deweygolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
-        "image": `https://delawaregolfcarts.com${ogImage}`,
+        "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+        "image": `https://deweygolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {

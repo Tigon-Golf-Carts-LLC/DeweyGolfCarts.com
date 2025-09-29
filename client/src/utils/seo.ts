@@ -22,7 +22,7 @@ export interface GeneratedSEO {
 }
 
 // Default Open Graph image fallback
-const DEFAULT_OG_IMAGE = "/attached_assets/Dewey Golf Carts Logo.png";
+const DEFAULT_OG_IMAGE = "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
 const SITE_PHONE = "1-844-844-6638";
 const DEFAULT_OG_WIDTH = 1200;
 const DEFAULT_OG_HEIGHT = 630;

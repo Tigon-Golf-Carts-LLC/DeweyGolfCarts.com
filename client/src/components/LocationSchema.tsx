@@ -22,8 +22,8 @@ export default function LocationSchema({
       "name": `Dewey Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Sussex County, Delaware. Premium DENAGO and Evolution electric golf carts available.`,
       "url": `https://deweygolfcarts.com/sussex-county/${municipalityName.toLowerCase().replace(/\s+/g, '-')}`,
-      "logo": "https://deweygolfcarts.com/attached_assets/Dewey Golf Carts Logo.png",
-      "image": "https://deweygolfcarts.com/attached_assets/Dewey Golf Carts Logo.png",
+      "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "image": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "telephone": "1-844-844-6638",
       "email": "info@deweygolfcarts.com",
       "address": {
