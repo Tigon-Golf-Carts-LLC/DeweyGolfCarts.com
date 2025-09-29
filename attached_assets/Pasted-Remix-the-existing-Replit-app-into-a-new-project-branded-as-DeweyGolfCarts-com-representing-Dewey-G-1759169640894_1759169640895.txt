@@ -1,0 +1,214 @@
+Remix the existing Replit app into a new project branded as DeweyGolfCarts.com, representing Dewey Golf Carts. This site will target Sussex County, Delaware, with a main county landing page and town-specific pages for all listed towns and beach areas.
+
+Step 1: Rename and Rebrand
+
+Global Replacement:
+
+Replace every instance of the old brand name with Dewey Golf Carts.
+
+Update all <title>, <meta> tags, <h1>, <h2>, <h3>, and navigation elements with the new brand name.
+
+Ensure phone numbers, addresses, and references are updated to Dewey, Delaware.
+
+File & Folder Structure:
+
+Rename all relevant files and folders to match the Dewey brand.
+
+Example:
+
+/public/images/old-logo.png → /public/images/dewey-golf-carts-logo.png
+
+/pages/old-brand/ → /pages/dewey-golf-carts/
+
+Update import paths and references so no links are broken.
+
+Step 2: County & Town Structure
+
+The site must focus on Sussex County, Delaware, with Dewey Beach as the core hub.
+
+County Landing Page
+
+URL: /sussex-county-delaware
+
+Title:
+Golf Carts for Sale and Rent in Sussex County, Delaware | Dewey Golf Carts
+
+Meta Description:
+"Explore golf carts for sale, rentals, and services in Sussex County, Delaware. Serving Dewey Beach, Rehoboth Beach, Bethany Beach, Lewes, and more towns near you."
+
+Include:
+
+Introductory section about Sussex County golf carts.
+
+Grid or list linking to each town page.
+
+Highlight Dewey Beach as the main location.
+
+Towns to Include
+
+These towns must have individual location pages. Duplicate mentions have been deduplicated for clarity.
+
+Town Name	URL Path
+Bethany Beach	/sussex-county/bethany-beach
+Bethel	/sussex-county/bethel
+Blades	/sussex-county/blades
+Bridgeville	/sussex-county/bridgeville
+Dagsboro	/sussex-county/dagsboro
+Delmar	/sussex-county/delmar
+Dewey Beach	/sussex-county/dewey-beach
+Ellendale	/sussex-county/ellendale
+Fenwick Island	/sussex-county/fenwick-island
+Frankford	/sussex-county/frankford
+Georgetown	/sussex-county/georgetown
+Greenwood	/sussex-county/greenwood
+Henlopen Acres	/sussex-county/henlopen-acres
+Laurel	/sussex-county/laurel
+Lewes	/sussex-county/lewes
+Milford	/sussex-county/milford
+Millsboro	/sussex-county/millsboro
+Millville	/sussex-county/millville
+Milton	/sussex-county/milton
+Ocean View	/sussex-county/ocean-view
+Rehoboth Beach	/sussex-county/rehoboth-beach
+Seaford	/sussex-county/seaford
+Selbyville	/sussex-county/selbyville
+Slaughter Beach	/sussex-county/slaughter-beach
+South Bethany	/sussex-county/south-bethany
+Step 3: Town Page Requirements
+
+Each town page must include:
+
+H1 Example:
+Golf Carts in Dewey Beach, Sussex County, Delaware
+
+Meta Title:
+Golf Carts for Sale and Rentals in Dewey Beach, DE | Dewey Golf Carts
+
+Meta Description:
+"Buy, rent, or service golf carts in Dewey Beach, Delaware. Serving Sussex County with premium electric and street-legal golf carts."
+
+Content Sections:
+
+Introduction specific to that town.
+
+CTA: “Call us today for sales, rentals, and golf cart service.”
+
+Internal links to nearby towns.
+
+Step 4: Dynamic Data Handling
+Create towns.json
+
+Add a JSON file for dynamic page generation:
+
+[
+  { "name": "Bethany Beach", "slug": "bethany-beach" },
+  { "name": "Bethel", "slug": "bethel" },
+  { "name": "Blades", "slug": "blades" },
+  { "name": "Bridgeville", "slug": "bridgeville" },
+  { "name": "Dagsboro", "slug": "dagsboro" },
+  { "name": "Delmar", "slug": "delmar" },
+  { "name": "Dewey Beach", "slug": "dewey-beach" },
+  { "name": "Ellendale", "slug": "ellendale" },
+  { "name": "Fenwick Island", "slug": "fenwick-island" },
+  { "name": "Frankford", "slug": "frankford" },
+  { "name": "Georgetown", "slug": "georgetown" },
+  { "name": "Greenwood", "slug": "greenwood" },
+  { "name": "Henlopen Acres", "slug": "henlopen-acres" },
+  { "name": "Laurel", "slug": "laurel" },
+  { "name": "Lewes", "slug": "lewes" },
+  { "name": "Milford", "slug": "milford" },
+  { "name": "Millsboro", "slug": "millsboro" },
+  { "name": "Millville", "slug": "millville" },
+  { "name": "Milton", "slug": "milton" },
+  { "name": "Ocean View", "slug": "ocean-view" },
+  { "name": "Rehoboth Beach", "slug": "rehoboth-beach" },
+  { "name": "Seaford", "slug": "seaford" },
+  { "name": "Selbyville", "slug": "selbyville" },
+  { "name": "Slaughter Beach", "slug": "slaughter-beach" },
+  { "name": "South Bethany", "slug": "south-bethany" }
+]
+
+Step 5: SEO & Metadata Automation
+
+Dynamic Titles:
+
+<title>{`${pageH1} | Dewey Golf Carts`}</title>
+
+
+Dynamic Meta Descriptions:
+
+"Explore golf carts for sale and rentals in [Location]. Call Dewey Golf Carts for premium electric and street-legal carts in Sussex County, DE."
+
+
+OpenGraph Rules:
+
+Use town hero images for social previews.
+
+Add og:title, og:description, and og:image automatically.
+
+Step 6: Navigation & Layout
+
+Update site navigation to include:
+
+Home
+
+Sussex County (link to /sussex-county-delaware)
+
+Dropdown Menu: All 25 towns
+
+Sales
+
+Rentals
+
+Service
+
+Contact
+
+Step 7: Image Replacement
+
+Replace all images with Dewey Golf Carts branding.
+
+Use SEO-friendly names:
+
+dewey-beach-golf-cart.jpg
+
+sussex-county-rental-carts.png
+
+Update alt text:
+
+"Street-legal golf cart in Rehoboth Beach, Delaware"
+
+Step 8: Testing & Deployment
+
+Run tests for broken links and missing images.
+
+Check dynamic routing for all 25 towns.
+
+Validate Lighthouse scores for SEO and performance.
+
+Deploy to Replit live URL and confirm DNS points to DeweyGolfCarts.com.
+
+Step 9: Example Town Page
+
+Dewey Beach Page Example:
+
+URL: /sussex-county/dewey-beach
+
+H1: Golf Carts in Dewey Beach, Sussex County, Delaware
+
+Title: Golf Carts for Sale and Rentals in Dewey Beach, DE | Dewey Golf Carts
+
+Meta Description:
+"Buy, rent, or service golf carts in Dewey Beach, Delaware. Serving Sussex County with premium electric and street-legal golf carts."
+
+Step 10: Verification
+
+Final checks before launch:
+
+All references to old brand removed.
+
+Sussex County and Dewey Beach emphasized as core service area.
+
+Metadata dynamically adapts per town.
+
+Navigation fully functional across 25 town pages.
