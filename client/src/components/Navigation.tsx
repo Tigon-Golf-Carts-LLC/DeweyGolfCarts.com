@@ -35,15 +35,15 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/Delaware Golf Carts_1756222749921.png" 
-                alt="Delaware Golf Carts Logo" 
+                src="/attached_assets/Dewey Golf Carts Logo.png" 
+                alt="Dewey Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DELAWARE<br />
+                  DEWEY<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -85,7 +85,7 @@ export default function Navigation() {
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/sussex-county-golf-carts" className="w-full">
+                    <Link href="/sussex-county-delaware" className="w-full">
                       Sussex County
                     </Link>
                   </DropdownMenuItem>
@@ -173,7 +173,7 @@ export default function Navigation() {
                       Kent County
                     </Link>
                     <Link
-                      href="/sussex-county-golf-carts"
+                      href="/sussex-county-delaware"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >

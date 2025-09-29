@@ -28,28 +28,28 @@ export default function HomePage() {
         autoGenerate={true}
         pageType="home"
         pageName="home"
-        h1Text="Delaware Golf Carts - Statewide Premier Dealership"
-        canonicalUrl="https://delawaregolfcarts.com/"
+        h1Text="Dewey Golf Carts - Sussex County Delaware Premier Dealership"
+        canonicalUrl="https://deweygolfcarts.com/"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Delaware Golf Carts - Premier Electric Golf Cart Dealership in Delaware",
-          description: "Discover premium electric golf carts from Denago and Evolution at Delaware Golf Carts. Expert sales, service, rentals, and financing throughout all Delaware counties.",
-          url: "https://delawaregolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://delawaregolfcarts.com/" }],
+          title: "Dewey Golf Carts - Premier Electric Golf Cart Dealership in Sussex County Delaware",
+          description: "Discover premium electric golf carts from Denago and Evolution at Dewey Golf Carts. Expert sales, service, rentals, and financing throughout Sussex County Delaware.",
+          url: "https://deweygolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://deweygolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Delaware Golf Carts helped me find the perfect cart for my needs in Rehoboth Beach.",
+              reviewBody: "Excellent service and quality golf carts. The team at Dewey Golf Carts helped me find the perfect cart for my needs in Rehoboth Beach.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Delaware.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Sussex County Delaware.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
@@ -70,11 +70,11 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Delaware Golf Carts - Statewide Premier Dealership
+                Dewey Golf Carts - Sussex County Delaware Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving all Delaware counties with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Wilmington to Rehoboth Beach. 
-                Serving New Castle, Kent, and Sussex Counties with all Delaware towns, cities, and communities including Wilmington, Dover, and Rehoboth Beach.
+                Serving Sussex County Delaware with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions throughout the beach communities. 
+                From Dewey Beach to Bethany Beach, serving all 25 Sussex County municipalities including Rehoboth Beach, Ocean City, and Fenwick Island.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
@@ -104,7 +104,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Delaware Golf Carts?
+            Why Choose Dewey Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 

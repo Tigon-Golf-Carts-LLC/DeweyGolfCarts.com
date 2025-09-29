@@ -1,5 +1,5 @@
-// Delaware Golf Carts - Professional Dealership Background Images
-// 7 new professional Delaware golf cart dealership images for dynamic backgrounds
+// Dewey Golf Carts - Professional Dealership Background Images
+// 7 new professional Dewey golf cart dealership images for dynamic backgrounds
 
 import image1 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership_1756222327804.jpeg";
 import image2 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 2_1756222327804.jpeg";
@@ -21,20 +21,20 @@ export const backgroundImages = [
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // Delaware Golf Carts main dealership for homepage
-  inventory: image2,      // Delaware Golf Carts showroom display
-  rentals: image3,        // Delaware Golf Carts service-focused view
-  services: image4,       // Delaware Golf Carts professional service area
-  about: image5,          // Delaware Golf Carts welcoming interior
-  contact: image6,        // Delaware Golf Carts customer service area
-  showroom: image7,       // Delaware Golf Carts premium showroom
-  denago: image4,         // Delaware Golf Carts service area for Denago vehicles
-  evolution: image5,      // Delaware Golf Carts interior for Evolution vehicles
-  vehicle: image3,        // Delaware Golf Carts individual vehicle display
-  vehicleDetail: image7,  // Delaware Golf Carts premium vehicle showcase
-  counties: image2,       // Delaware Golf Carts for county pages
-  locations: image6,      // Delaware Golf Carts for location pages
-  default: image1,        // Delaware Golf Carts main dealership as fallback
+  home: image1,           // Dewey Golf Carts main dealership for homepage
+  inventory: image2,      // Dewey Golf Carts showroom display
+  rentals: image3,        // Dewey Golf Carts service-focused view
+  services: image4,       // Dewey Golf Carts professional service area
+  about: image5,          // Dewey Golf Carts welcoming interior
+  contact: image6,        // Dewey Golf Carts customer service area
+  showroom: image7,       // Dewey Golf Carts premium showroom
+  denago: image4,         // Dewey Golf Carts service area for Denago vehicles
+  evolution: image5,      // Dewey Golf Carts interior for Evolution vehicles
+  vehicle: image3,        // Dewey Golf Carts individual vehicle display
+  vehicleDetail: image7,  // Dewey Golf Carts premium vehicle showcase
+  counties: image2,       // Dewey Golf Carts for county pages
+  locations: image6,      // Dewey Golf Carts for location pages
+  default: image1,        // Dewey Golf Carts main dealership as fallback
 };
 
 // Function to get background image for a specific page

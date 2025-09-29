@@ -15,33 +15,32 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Lackawanna County Golf Carts",
-  "alternateName": "CCGC",
-  "description": "Premier golf cart dealer in Lackawanna County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://lackawannagolfcarts.com",
-  "logo": "https://lackawannagolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
+  "name": "Dewey Golf Carts",
+  "alternateName": "DGC",
+  "description": "Premier golf cart dealer in Sussex County, Delaware specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://deweygolfcarts.com",
+  "logo": "https://deweygolfcarts.com/attached_assets/Dewey Golf Carts Logo.png",
   "image": [
-    "https://lackawannagolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
-    "https://lackawannagolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+    "https://deweygolfcarts.com/attached_assets/Dewey Golf Carts Logo.png"
   ],
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@deweygolfcarts.com",
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "PA",
+    "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Luzerne County"
+    "addressLocality": "Sussex County"
   },
   "areaServed": {
     "@type": "State",
-    "name": "Pennsylvania"
+    "name": "Delaware"
   },
   "serviceArea": {
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 40.8473,
-      "longitude": -75.7413
+      "latitude": 38.6928,
+      "longitude": -75.0713
     },
     "geoRadius": "50000"
   },
@@ -85,12 +84,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://lackawannagolfcarts.com/#localbusiness",
-  "name": "Lehigh County Golf Carts",
-  "description": "Premier golf cart dealer serving all 24 Lehigh County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://lackawannagolfcarts.com",
+  "@id": "https://deweygolfcarts.com/#localbusiness",
+  "name": "Dewey Golf Carts",
+  "description": "Premier golf cart dealer serving all 25 Sussex County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://deweygolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@deweygolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -100,22 +99,20 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "PA",
+    "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Lehigh County"
+    "addressLocality": "Sussex County"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 40.6023,
-    "longitude": -75.4714
+    "latitude": 38.6928,
+    "longitude": -75.0713
   },
   "areaServed": [
-    "Allentown", "Bethlehem", "Emmaus", "Macungie", "Catasauqua", "Coopersburg",
-    "Fountain Hill", "Alburtis", "Slatington", "Coplay", "Lower Macungie Township",
-    "South Whitehall Township", "Upper Macungie Township", "Whitehall Township",
-    "Salisbury Township", "North Whitehall Township", "Upper Saucon Township",
-    "Lower Milford Township", "Lynn Township", "Heidelberg Township", "Washington Township",
-    "Weisenberg Township", "Lowhill Township", "Upper Saucon Township"
+    "Bethany Beach", "Bethel", "Blades", "Bridgeville", "Dagsboro", "Delmar",
+    "Dewey Beach", "Ellendale", "Fenwick Island", "Frankford", "Georgetown", "Greenwood",
+    "Henlopen Acres", "Laurel", "Lewes", "Milford", "Millsboro", "Millville",
+    "Milton", "Ocean View", "Rehoboth Beach", "Seaford", "Selbyville", "Slaughter Beach", "South Bethany"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -144,21 +141,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://lackawannagolfcarts.com/#website",
-  "name": "Lehigh County Golf Carts",
-  "description": "Official website for Lehigh County Golf Carts - Pennsylvania's premier electric golf cart dealer",
-  "url": "https://lackawannagolfcarts.com",
+  "@id": "https://deweygolfcarts.com/#website",
+  "name": "Dewey Golf Carts",
+  "description": "Official website for Dewey Golf Carts - Sussex County Delaware's premier electric golf cart dealer",
+  "url": "https://deweygolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://lackawannagolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://deweygolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Lehigh County Golf Carts"
+    "name": "Dewey Golf Carts"
   }
 });
 
@@ -176,7 +173,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://lackawannagolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://deweygolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -184,7 +181,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://lackawannagolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://deweygolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -192,11 +189,11 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Lehigh County Golf Carts",
+      "name": "Dewey Golf Carts",
       "telephone": "1-844-844-6638",
-      "email": "info@lackawannagolfcarts.com"
+      "email": "info@deweygolfcarts.com"
     },
-    "url": `https://lackawannagolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://deweygolfcarts.com/vehicles/${vehicle.id}`
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -237,14 +234,14 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Lehigh County, Pennsylvania",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Sussex County, Delaware",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Lehigh County Golf Carts"
+    "name": "Dewey Golf Carts"
   },
   "areaServed": {
     "@type": "State",
-    "name": "Pennsylvania"
+    "name": "Delaware"
   },
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -297,24 +294,24 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://lackawannagolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://deweygolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://lackawannagolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://deweygolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Ocean County Golf Carts",
-  "description": "Get in touch with Ocean County Golf Carts for sales, service, rentals, and support",
-  "url": "https://lackawannagolfcarts.com/contact",
+  "name": "Contact Dewey Golf Carts",
+  "description": "Get in touch with Dewey Golf Carts for sales, service, rentals, and support",
+  "url": "https://deweygolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Ocean County Golf Carts",
+    "name": "Dewey Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -325,7 +322,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@tigongolfcarts.com",
+        "email": "info@deweygolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -337,20 +334,20 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Lehigh County, Pennsylvania`,
-  "url": `https://lackawannagolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Sussex County, Delaware`,
+  "url": `https://deweygolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Lehigh County Golf Carts",
+    "name": "Dewey Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Lehigh County",
+        "name": "Sussex County",
         "containedInPlace": {
           "@type": "State",
-          "name": "Pennsylvania"
+          "name": "Delaware"
         }
       }
     }
@@ -362,13 +359,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://lackawannagolfcarts.com"
+        "item": "https://deweygolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://lackawannagolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
+        "item": `https://deweygolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }

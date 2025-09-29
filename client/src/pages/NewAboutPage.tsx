@@ -15,7 +15,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all Delaware counties with the best golf cart experience throughout the First State."
+      description: "Passionate about providing Sussex County Delaware with the best golf cart experience throughout the beach communities."
     },
     {
       name: "Sarah Martinez",
@@ -51,7 +51,7 @@ export default function NewAboutPage() {
     {
       icon: Target,
       title: "Local Focus",
-      description: "Proud to serve all Delaware counties with personalized, community-focused service."
+      description: "Proud to serve Sussex County Delaware with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -66,8 +66,8 @@ export default function NewAboutPage() {
         autoGenerate={true}
         pageType="about"
         pageName="about"
-        h1Text="About Delaware Golf Carts"
-        canonicalUrl="https://delawaregolfcarts.com/about"
+        h1Text="About Dewey Golf Carts"
+        canonicalUrl="https://deweygolfcarts.com/about"
         ogType="website"
       />
       

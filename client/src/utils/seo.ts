@@ -22,7 +22,7 @@ export interface GeneratedSEO {
 }
 
 // Default Open Graph image fallback
-const DEFAULT_OG_IMAGE = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+const DEFAULT_OG_IMAGE = "/attached_assets/Dewey Golf Carts Logo.png";
 const SITE_PHONE = "1-844-844-6638";
 const DEFAULT_OG_WIDTH = 1200;
 const DEFAULT_OG_HEIGHT = 630;
@@ -46,7 +46,7 @@ export function extractPageTitle(config: PageSEOConfig): string {
     return convertFileNameToTitle(config.fileName);
   }
   
-  return "Delaware Golf Carts - Premier Electric Golf Cart Dealership";
+  return "Dewey Golf Carts - Premier Electric Golf Cart Dealership";
 }
 
 // Convert string to Title Case
@@ -82,12 +82,12 @@ export function generateMetaDescription(config: PageSEOConfig): string {
 
   switch (pageType) {
     case 'home':
-      benefitPhrase = "Discover premium electric golf carts from Delaware's premier dealership with expert sales, service, and rentals statewide";
+      benefitPhrase = "Discover premium electric golf carts from Sussex County's premier dealership with expert sales, service, and rentals throughout Delaware";
       break;
     case 'location':
       benefitPhrase = townName 
-        ? `Get professional golf cart sales, rentals, and service in ${townName}, Delaware with free local delivery and expert support`
-        : "Get professional golf cart sales, rentals, and service throughout Delaware with free local delivery";
+        ? `Get professional golf cart sales, rentals, and service in ${townName}, Sussex County, Delaware with free local delivery and expert support`
+        : "Get professional golf cart sales, rentals, and service throughout Sussex County, Delaware with free local delivery";
       break;
     case 'vehicle':
       benefitPhrase = "Explore premium electric golf carts with competitive financing, comprehensive warranties, and professional service";
@@ -102,16 +102,16 @@ export function generateMetaDescription(config: PageSEOConfig): string {
       benefitPhrase = "Get professional golf cart maintenance, repairs, and upgrades from certified technicians with genuine parts";
       break;
     case 'about':
-      benefitPhrase = "Learn about Delaware's trusted golf cart specialists providing premium electric vehicles and exceptional customer service";
+      benefitPhrase = "Learn about Sussex County's trusted golf cart specialists providing premium electric vehicles and exceptional customer service";
       break;
     case 'contact':
-      benefitPhrase = "Connect with Delaware's golf cart experts for personalized service, expert advice, and immediate assistance";
+      benefitPhrase = "Connect with Sussex County's golf cart experts for personalized service, expert advice, and immediate assistance";
       break;
     case 'policy':
       benefitPhrase = "Review our comprehensive policies ensuring transparent, professional service for all golf cart purchases and rentals";
       break;
     default:
-      benefitPhrase = "Experience Delaware's premier golf cart dealership with professional sales, service, and rental solutions";
+      benefitPhrase = "Experience Sussex County's premier golf cart dealership with professional sales, service, and rental solutions";
   }
 
   return `${benefitPhrase}. Call ${SITE_PHONE}.`;
@@ -167,7 +167,7 @@ export function getOGImageURL(config: PageSEOConfig): { url: string; width: numb
 
 // Generate appropriate keywords
 export function generateKeywords(config: PageSEOConfig): string {
-  const baseKeywords = "golf carts Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals";
+  const baseKeywords = "golf carts Sussex County Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals";
   const pageType = config.pageType || 'home';
   const townName = config.townName;
 
@@ -176,7 +176,7 @@ export function generateKeywords(config: PageSEOConfig): string {
   switch (pageType) {
     case 'location':
       if (townName) {
-        specificKeywords = `${townName} golf carts, ${townName} golf cart sales, ${townName} golf cart rentals, ${townName} Delaware`;
+        specificKeywords = `${townName} golf carts, ${townName} golf cart sales, ${townName} golf cart rentals, ${townName} Sussex County Delaware`;
       }
       break;
     case 'vehicle':

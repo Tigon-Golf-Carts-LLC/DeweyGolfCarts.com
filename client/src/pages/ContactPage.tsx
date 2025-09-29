@@ -74,31 +74,31 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Delaware Golf Carts - Main Location",
-      value: "123 Golf Cart Lane, Delaware 19971",
+      label: "Dewey Golf Carts - Main Location",
+      value: "123 Coastal Highway, Dewey Beach, DE 19971",
       phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
-      label: "Delaware Statewide Service Area",
-      value: "Serving all Delaware counties and municipalities",
+      label: "Sussex County Service Area",
+      value: "Serving all Sussex County Delaware municipalities",
       phone: "1-844-844-6638",
     },
     {
       icon: Phone,
-      label: "Delaware Main Line",
+      label: "Sussex County Main Line",
       value: "1-844-844-6638",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@delawaregolfcarts.com",
+      value: "info@deweygolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "delawaregolfcarts.com",
-      link: "https://delawaregolfcarts.com",
+      value: "deweygolfcarts.com",
+      link: "https://deweygolfcarts.com",
     },
   ];
 
@@ -114,8 +114,8 @@ export default function ContactPage() {
         autoGenerate={true}
         pageType="contact"
         pageName="contact"
-        h1Text="Contact Delaware Golf Carts"
-        canonicalUrl="https://delawaregolfcarts.com/contact"
+        h1Text="Contact Dewey Golf Carts"
+        canonicalUrl="https://deweygolfcarts.com/contact"
         ogType="website"
       />
 

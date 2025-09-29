@@ -32,11 +32,11 @@ export const DELAWARE_COUNTIES: County[] = [
   },
   {
     name: 'Sussex County',
-    slug: 'sussex-county',
+    slug: 'sussex-county-delaware',
     seat: 'Georgetown',
-    url: '/sussex-county-golf-carts', 
+    url: '/sussex-county-delaware', 
     population: 237378,
-    description: 'Southern Delaware county, known for beaches and coastal communities',
+    description: 'Southern Delaware county, known for beautiful beaches and coastal communities including Dewey Beach, Rehoboth Beach, and Bethany Beach',
     coordinates: { lat: 38.6901, lng: -75.3855 }
   }
 ];

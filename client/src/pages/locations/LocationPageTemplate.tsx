@@ -52,7 +52,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
         pageName="locations"
         h1Text={`${name} Golf Carts`}
         townName={name}
-        canonicalUrl={`https://delawaregolfcarts.com${municipality.url}`}
+        canonicalUrl={`https://deweygolfcarts.com${municipality.url}`}
         ogType="website"
       />
 
@@ -71,7 +71,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, Delaware. Your trusted Delaware golf cart specialists.
+              in {name}, Sussex County, Delaware. Your trusted Dewey Golf Carts specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
