@@ -1,13 +1,18 @@
-// Dewey Golf Carts - Professional Dealership Background Images
-// 7 new professional Dewey golf cart dealership images for dynamic backgrounds
+// Dewey Golf Carts - Professional Showroom Background Images
+// 12 new professional Dewey Golf Carts showroom images with branded representative
 
-import image1 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership_1756222327804.jpeg";
-import image2 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 2_1756222327804.jpeg";
-import image3 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 3_1756222327805.jpeg";
-import image4 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 4_1756222327805.jpeg";
-import image5 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 5_1756222327805.jpeg";
-import image6 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 6_1756222327806.jpeg";
-import image7 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 7_1756222327806.jpeg";
+import image1 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS_1759168704571.png";
+import image2 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 2_1759168704571.png";
+import image3 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 1_1759168704572.png";
+import image4 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 3_1759168704568.png";
+import image5 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 4_1759168704569.png";
+import image6 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 5_1759168704569.png";
+import image7 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 6_1759168704569.png";
+import image8 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 8_1759168704570.png";
+import image9 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 9_1759168704570.png";
+import image10 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 10_1759168704570.png";
+import image11 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 11_1759168704571.png";
+import image12 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 13_1759168704571.png";
 
 export const backgroundImages = [
   image1,
@@ -17,24 +22,31 @@ export const backgroundImages = [
   image5,
   image6,
   image7,
+  image8,
+  image9,
+  image10,
+  image11,
+  image12,
 ];
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // Dewey Golf Carts main dealership for homepage
-  inventory: image2,      // Dewey Golf Carts showroom display
-  rentals: image3,        // Dewey Golf Carts service-focused view
-  services: image4,       // Dewey Golf Carts professional service area
-  about: image5,          // Dewey Golf Carts welcoming interior
-  contact: image6,        // Dewey Golf Carts customer service area
-  showroom: image7,       // Dewey Golf Carts premium showroom
-  denago: image4,         // Dewey Golf Carts service area for Denago vehicles
-  evolution: image5,      // Dewey Golf Carts interior for Evolution vehicles
-  vehicle: image3,        // Dewey Golf Carts individual vehicle display
-  vehicleDetail: image7,  // Dewey Golf Carts premium vehicle showcase
-  counties: image2,       // Dewey Golf Carts for county pages
-  locations: image6,      // Dewey Golf Carts for location pages
-  default: image1,        // Dewey Golf Carts main dealership as fallback
+  home: image1,           // Dewey Beach Golf Carts main showroom with representative
+  inventory: image4,      // Dewey Golf Carts professional showroom display
+  rentals: image5,        // Dewey Golf Carts coastal showroom view
+  services: image6,       // Dewey Golf Carts service-focused interior
+  about: image7,          // Dewey Golf Carts welcoming showroom
+  contact: image8,        // Dewey Golf Carts customer service area
+  showroom: image9,       // Dewey Golf Carts premium showroom experience
+  denago: image10,        // Dewey Golf Carts with professional atmosphere
+  evolution: image11,     // Dewey Golf Carts upscale interior
+  vehicle: image12,       // Dewey Golf Carts individual vehicle display
+  vehicleDetail: image2,  // Dewey Beach Golf Carts premium showcase
+  counties: image3,       // Dewey Beach Golf Carts for county pages
+  locations: image7,      // Dewey Golf Carts for location pages
+  financing: image8,      // Dewey Golf Carts for financing page
+  ecoimpact: image9,      // Dewey Golf Carts for eco page
+  default: image1,        // Dewey Beach Golf Carts main showroom as fallback
 };
 
 // Function to get background image for a specific page
@@ -52,7 +64,7 @@ export const getRandomBackground = (): string => {
 export const getHeroBackgroundStyle = (pageName: string) => {
   const backgroundImage = getPageBackground(pageName);
   return {
-    backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.75), rgba(14, 46, 85, 0.75)), url(${backgroundImage})`,
+    backgroundImage: `linear-gradient(rgba(14, 46, 85, 0.65), rgba(14, 46, 85, 0.65)), url(${backgroundImage})`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     backgroundRepeat: 'no-repeat'
