@@ -28,38 +28,39 @@ export default function ImageObjectSchema({
   contentUrl,
   thumbnailUrl,
   caption,
-  copyrightHolder = "Atlantic County Golf Carts",
-  creditText,
-  creator = "Atlantic County Golf Carts",
-  datePublished,
-  license,
-  acquireLicensePage
+  copyrightHolder = "Dewey Golf Carts",
+  creditText = "Photo by Dewey Golf Carts",
+  creator = "Dewey Golf Carts",
+  datePublished = new Date().toISOString().split('T')[0],
+  license = "https://deweygolfcarts.com/policies/terms-conditions",
+  acquireLicensePage = "https://deweygolfcarts.com/contact"
 }: ImageObjectSchemaProps) {
   useEffect(() => {
     const structuredData = {
       "@context": "https://schema.org",
       "@type": "ImageObject",
-      "url": url.startsWith('http') ? url : `https://lackawannagolfcarts.com${url}`,
+      "url": url.startsWith('http') ? url : `https://deweygolfcarts.com${url}`,
       ...(name && { "name": name }),
       ...(description && { "description": description }),
       ...(width && { "width": width }),
       ...(height && { "height": height }),
       "encodingFormat": encodingFormat,
-      "contentUrl": contentUrl || (url.startsWith('http') ? url : `https://lackawannagolfcarts.com${url}`),
+      "contentUrl": contentUrl || (url.startsWith('http') ? url : `https://deweygolfcarts.com${url}`),
       ...(thumbnailUrl && { "thumbnailUrl": thumbnailUrl }),
       ...(caption && { "caption": caption }),
       "copyrightHolder": {
         "@type": "Organization",
         "name": copyrightHolder
       },
-      ...(creditText && { "creditText": creditText }),
+      "creditText": creditText,
       "creator": {
         "@type": "Organization",
         "name": creator
       },
-      ...(datePublished && { "datePublished": datePublished }),
-      ...(license && { "license": license }),
-      ...(acquireLicensePage && { "acquireLicensePage": acquireLicensePage })
+      "datePublished": datePublished,
+      "license": license,
+      "acquireLicensePage": acquireLicensePage,
+      "copyrightNotice": `© ${new Date().getFullYear()} ${copyrightHolder}. All rights reserved.`
     };
     
     const existingScript = document.querySelector('script[type="application/ld+json"][data-imageobject]');

@@ -57,9 +57,22 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://lackawannagolfcarts.com/attached_assets/${image}`,
+        "url": `https://deweygolfcarts.com/attached_assets/${image}`,
         "width": 800,
-        "height": 600
+        "height": 600,
+        "encodingFormat": "image/jpeg",
+        "copyrightHolder": {
+          "@type": "Organization",
+          "name": "Dewey Golf Carts"
+        },
+        "creator": {
+          "@type": "Organization",
+          "name": "Dewey Golf Carts"
+        },
+        "creditText": "Product photo by Dewey Golf Carts",
+        "license": "https://deweygolfcarts.com/policies/terms-conditions",
+        "acquireLicensePage": "https://deweygolfcarts.com/contact",
+        "copyrightNotice": `© ${new Date().getFullYear()} Dewey Golf Carts. All rights reserved.`
       },
       "category": category,
       "condition": condition,
@@ -79,13 +92,14 @@ export default function ProductSchema({
         ...(priceValidUntil && { "priceValidUntil": priceValidUntil }),
         "seller": {
           "@type": "Organization",
-          "name": "Lackawanna County Golf Carts",
+          "name": "Dewey Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@lackawannagolfcarts.com",
+          "email": "info@deweygolfcarts.com",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lackawanna County",
-            "addressRegion": "PA",
+            "addressLocality": "Dewey Beach",
+            "addressRegion": "DE",
+            "postalCode": "19971",
             "addressCountry": "US"
           }
         },

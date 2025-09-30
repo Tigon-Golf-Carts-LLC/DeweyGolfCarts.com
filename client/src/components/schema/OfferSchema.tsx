@@ -34,11 +34,11 @@ export default function OfferSchema({
   validFrom,
   validThrough,
   seller = {
-    name: "Atlantic County Golf Carts",
+    name: "Dewey Golf Carts",
     telephone: "1-844-844-6638",
-    email: "info@lackawannagolfcarts.com"
+    email: "info@deweygolfcarts.com"
   },
-  eligibleRegion = "Atlantic County, NJ",
+  eligibleRegion = "Sussex County, DE",
   priceSpecification = []
 }: OfferSchemaProps) {
   useEffect(() => {

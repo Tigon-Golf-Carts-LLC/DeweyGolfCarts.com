@@ -1,0 +1,119 @@
+
+
+deweygolfcarts.com
+
+PrivacyTerms
+https://deweygolfcarts.com/
+URL Inspection
+
+Image Metadata
+Tested on: Sep 30, 2025, 7:54 AM
+check_circle
+1 valid item detected
+Valid items are eligible for Google Search's rich results. Learn more
+Details
+Crawl
+check_circle
+Crawled successfully on Sep 30, 2025, 7:54:23 AM
+Detected items
+check_circle
+logo.png
+4 non-critical issues
+
+Missing field "creditText" (optional)
+Missing field "license" (optional)
+Missing field "copyrightNotice" (optional)
+Missing field "acquireLicensePage" (optional)
+type
+ImageObject
+url
+https://lackawannagolfcarts.com/logo.png
+name
+Lackawanna County Golf Carts Logo
+description
+Lackawanna County Golf Carts company logo featuring professional golf cart branding
+width
+400
+height
+400
+encodingFormat
+image/png
+contentUrl
+https://lackawannagolfcarts.com/logo.png
+copyrightHolder
+type
+Organization
+name
+Atlantic County Golf Carts
+creator
+type
+Organization
+name
+Atlantic County Golf Carts
+Tested page
+1
+<!DOCTYPE html>
+2
+<html lang="en"><head>
+3
+    <!-- Google Tag Manager -->
+4
+    <script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-T2N8WP43"></script><script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+5
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+6
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+7
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+8
+    })(window,document,'script','dataLayer','GTM-T2N8WP43');</script>
+9
+    <!-- End Google Tag Manager -->
+10
+    
+11
+    <!-- Google tag (gtag.js) -->
+12
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QBQMD47G6K"></script>
+13
+    <script>
+14
+      window.dataLayer = window.dataLayer || [];
+15
+      function gtag(){dataLayer.push(arguments);}
+16
+      gtag('js', new Date());
+17
+​
+18
+      gtag('config', 'G-QBQMD47G6K');
+19
+    </script>
+20
+    
+21
+    
+22
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+23
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+24
+    
+25
+    <!-- Favicon and Icons -->
+26
+    <link rel="icon" type="image/png" href="/attached_assets/DEWEY GOLF CARTS_1759158944726.png" />
+27
+    <link rel="apple-touch-icon" href="/attached_assets/DEWEY GOLF CARTS_1759158944726.png" />
+28
+    
+29
+    <!-- SEO Meta Tags -->
+30
+    <meta name="description" content="Discover premium electric golf carts from Sussex County&#39;s premier dealership with expert sales, service, and rentals throughout Delaware. Call 1-844-844-6638." />
+31
+    <meta name="keywords" content="golf carts Sussex County Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals" />
+32
+    <meta name="author" content="Rehoboth Golf Carts" />
+33
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />

@@ -8,6 +8,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/componen
 import { Search, Filter, Star, Phone, MapPin, Clock } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
+import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import type { Vehicle } from "@shared/schema";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
@@ -52,6 +53,11 @@ export default function NewInventoryPage() {
         h1Text="Golf Cart Inventory"
         canonicalUrl="https://delawaregolfcarts.com/inventory"
         ogType="website"
+      />
+      
+      <PageBreadcrumbs 
+        items={[]}
+        currentPage="Inventory"
       />
       
       <div className="min-h-screen bg-gray-50">
