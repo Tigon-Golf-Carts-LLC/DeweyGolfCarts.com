@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>Dewey Golf Carts</ShortName>
+  <Description>Search Dewey Golf Carts - Sussex County Delaware's premier golf cart dealer. DENAGO &amp; EVOLUTION sales, rentals, service.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://deweygolfcarts.com/favicon.ico</Image>
+  <Image width="64" height="64" type="image/png">https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png</Image>
+  <Url type="text/html" method="get" template="https://deweygolfcarts.com/search?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://deweygolfcarts.com/opensearch.xml"/>
+  <Url type="application/x-suggestions+json" template="https://deweygolfcarts.com/api/suggest?q={searchTerms}"/>
+  <Query role="example" searchTerms="golf cart"/>
+  <Developer>Dewey Golf Carts</Developer>
+  <Contact>info@deweygolfcarts.com</Contact>
+  <Tags>golf carts Delaware electric vehicles DENAGO EVOLUTION Sussex County beach rentals</Tags>
+  <LongName>Dewey Golf Carts - Sussex County Delaware Golf Cart Sales Rentals Service</LongName>
+  <Attribution>© 2024 Dewey Golf Carts LLC</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-US</Language>
+  <OutputEncoding>UTF-8</OutputEncoding>
+</OpenSearchDescription>

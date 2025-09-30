@@ -1,0 +1,367 @@
+# Dewey Golf Carts - Security Policy
+# Responsible Vulnerability Disclosure
+
+# ============================================
+# CONTACT INFORMATION
+# ============================================
+
+Contact: info@deweygolfcarts.com
+Phone: 1-844-844-6638
+Website: https://deweygolfcarts.com
+
+Preferred Languages: English
+
+# ============================================
+# SECURITY CONTACT
+# ============================================
+
+For security vulnerabilities and responsible disclosure:
+Email: info@deweygolfcarts.com
+Subject: "SECURITY - [Brief Description]"
+
+Response Time:
+- Critical vulnerabilities: Within 24 hours
+- High severity: Within 48 hours
+- Medium severity: Within 1 week
+- Low severity: Within 2 weeks
+
+# ============================================
+# DISCLOSURE POLICY
+# ============================================
+
+We support responsible security research and disclosure.
+
+If you discover a security vulnerability:
+
+1. Email us at info@deweygolfcarts.com with subject "SECURITY"
+2. Provide detailed information about the vulnerability
+3. Allow reasonable time for us to respond and address the issue
+4. Do not publicly disclose until we've had time to fix
+
+We commit to:
+- Acknowledge receipt within 24-48 hours
+- Provide regular updates on our progress
+- Credit you for the discovery (if desired)
+- Fix critical issues as quickly as possible
+
+# ============================================
+# SCOPE
+# ============================================
+
+In Scope:
+✓ deweygolfcarts.com (all subdomains)
+✓ Web application security
+✓ API endpoints
+✓ Database security (without actual data access)
+✓ Authentication/authorization issues
+✓ Session management
+✓ XSS, CSRF, SQL injection vulnerabilities
+✓ Data exposure or leakage
+✓ Business logic flaws
+
+Out of Scope:
+✗ Third-party services (unless directly integrated)
+✗ Social engineering attacks
+✗ Physical security
+✗ DDoS attacks
+✗ Spam or SEO issues
+✗ Issues in outdated browsers (IE11 and older)
+✗ Self-XSS requiring user interaction
+✗ Clickjacking on pages with no sensitive actions
+
+# ============================================
+# REPORTING GUIDELINES
+# ============================================
+
+When reporting a vulnerability, please include:
+
+1. Vulnerability Type: (e.g., XSS, SQL Injection, Authentication Bypass)
+2. Severity: Your assessment (Critical, High, Medium, Low)
+3. Affected URL/Endpoint: Specific location of the issue
+4. Steps to Reproduce: Clear, detailed reproduction steps
+5. Proof of Concept: Code, screenshots, or video (if applicable)
+6. Impact: What an attacker could potentially achieve
+7. Suggested Fix: If you have recommendations (optional)
+8. Your Contact Info: For follow-up questions (optional)
+
+Example Report:
+```
+Subject: SECURITY - SQL Injection in Search Endpoint
+
+Vulnerability Type: SQL Injection
+Severity: High
+Affected URL: https://deweygolfcarts.com/api/search
+Steps to Reproduce:
+1. Navigate to search page
+2. Enter payload: ' OR '1'='1
+3. Observe unauthorized data access
+
+Proof of Concept: [screenshot or code]
+Impact: Potential unauthorized database access
+Suggested Fix: Use parameterized queries
+Contact: researcher@example.com (optional)
+```
+
+# ============================================
+# RECOGNIZED RESEARCHERS
+# ============================================
+
+We maintain a hall of fame for security researchers who have 
+responsibly disclosed vulnerabilities (with their permission).
+
+To be listed, contact us with your disclosure.
+
+Current List: 
+- None yet (site recently launched)
+
+# ============================================
+# SECURITY BEST PRACTICES
+# ============================================
+
+Our Security Measures:
+
+## Infrastructure
+✓ HTTPS enforced (SSL/TLS encryption)
+✓ HTTP/2 for improved security and performance
+✓ Regular security updates
+✓ Secure hosting environment
+✓ DDoS protection enabled
+✓ CDN for distributed serving
+
+## Application Security
+✓ Input validation and sanitization
+✓ Output encoding
+✓ Parameterized queries (SQL injection prevention)
+✓ CSRF protection
+✓ XSS prevention
+✓ Secure session management
+✓ Strong password policies
+✓ Rate limiting on sensitive endpoints
+
+## Data Protection
+✓ Encryption at rest and in transit
+✓ Minimal data collection
+✓ Regular security audits
+✓ Secure backup procedures
+✓ Access control and authentication
+✓ Privacy-focused design
+
+## Third-Party Security
+✓ Regular dependency updates
+✓ Vulnerability scanning
+✓ Secure API integrations
+✓ Vendor security assessment
+
+# ============================================
+# SECURITY HEADERS
+# ============================================
+
+We implement the following security headers:
+
+✓ Strict-Transport-Security (HSTS)
+✓ X-Content-Type-Options: nosniff
+✓ X-Frame-Options: DENY (or SAMEORIGIN where appropriate)
+✓ X-XSS-Protection: 1; mode=block
+✓ Content-Security-Policy (CSP)
+✓ Referrer-Policy: strict-origin-when-cross-origin
+✓ Permissions-Policy
+
+# ============================================
+# AUTHENTICATION & AUTHORIZATION
+# ============================================
+
+Security Practices:
+- Secure password storage (bcrypt hashing)
+- Session timeout implementation
+- Account lockout after failed attempts
+- Secure password reset process
+- Two-factor authentication (where applicable)
+- Principle of least privilege
+
+# ============================================
+# PRIVACY & DATA HANDLING
+# ============================================
+
+Data Security:
+- Minimal personal data collection
+- Secure data transmission (HTTPS)
+- Encrypted sensitive data
+- Regular data cleanup
+- Compliance with privacy regulations
+- User control over their data
+
+See our Privacy Policy for more details:
+https://deweygolfcarts.com/privacy
+
+# ============================================
+# INCIDENT RESPONSE
+# ============================================
+
+In case of a security incident:
+
+1. Immediate Response:
+   - Contain the threat
+   - Assess the impact
+   - Preserve evidence
+
+2. Investigation:
+   - Determine root cause
+   - Identify affected systems/data
+   - Document findings
+
+3. Remediation:
+   - Fix the vulnerability
+   - Update security measures
+   - Implement preventive controls
+
+4. Communication:
+   - Notify affected parties (if applicable)
+   - Update stakeholders
+   - Public disclosure (if appropriate)
+
+5. Post-Incident:
+   - Lessons learned
+   - Update security procedures
+   - Training and awareness
+
+# ============================================
+# BUG BOUNTY
+# ============================================
+
+Status: Not Currently Active
+
+We appreciate security research but do not currently offer a 
+formal bug bounty program. However, we:
+
+✓ Recognize and credit researchers (with permission)
+✓ Respond promptly to all reports
+✓ Take all vulnerabilities seriously
+✓ May consider rewards for exceptional findings
+
+Future: We may implement a formal bug bounty program as we grow.
+
+# ============================================
+# LEGAL
+# ============================================
+
+Safe Harbor:
+We will not pursue legal action against security researchers who:
+- Follow responsible disclosure practices
+- Report vulnerabilities in good faith
+- Do not access or modify user data beyond what's necessary
+- Do not intentionally harm our services
+- Do not publicly disclose before we've had time to fix
+- Comply with all applicable laws
+
+We request that researchers:
+- Not exploit vulnerabilities for personal gain
+- Not access, download, or modify user data
+- Not degrade service performance or availability
+- Not use social engineering or physical attacks
+- Provide reasonable time for remediation
+
+# ============================================
+# SECURITY UPDATES
+# ============================================
+
+We regularly:
+- Update all software dependencies
+- Patch known vulnerabilities
+- Monitor security advisories
+- Conduct security reviews
+- Perform penetration testing
+- Train our team on security best practices
+
+Security Update Schedule:
+- Critical patches: Immediate (within 24 hours)
+- High priority: Within 7 days
+- Medium priority: Within 30 days
+- Routine updates: Monthly cycle
+
+# ============================================
+# COMPLIANCE & STANDARDS
+# ============================================
+
+We follow:
+✓ OWASP Top 10 guidelines
+✓ CWE/SANS Top 25
+✓ Industry security best practices
+✓ Delaware state regulations
+✓ Relevant federal laws
+✓ PCI DSS (for payment processing)
+✓ GDPR principles (for EU visitors)
+
+# ============================================
+# SECURITY RESOURCES
+# ============================================
+
+Useful Security Links:
+- OWASP: https://owasp.org
+- CVE Database: https://cve.mitre.org
+- Security Headers: https://securityheaders.com
+- SSL Labs: https://www.ssllabs.com
+
+Our Security Tools:
+- Regular vulnerability scanning
+- Dependency checking
+- Security header testing
+- SSL/TLS validation
+- Code analysis
+
+# ============================================
+# ACKNOWLEDGMENTS
+# ============================================
+
+We thank the security community for their efforts in making
+the web safer. Your responsible disclosure helps protect our
+customers and the broader internet community.
+
+Special thanks to:
+- Security researchers who report vulnerabilities responsibly
+- Open-source security tools and communities
+- Industry security standards organizations
+
+# ============================================
+# CONTACT
+# ============================================
+
+Security Issues: info@deweygolfcarts.com
+General Contact: info@deweygolfcarts.com
+Phone: 1-844-844-6638
+Address: Dewey Beach, Delaware 19971
+
+Business Hours:
+Summer: 8 AM - 7 PM Daily
+Off-Season: 9 AM - 5 PM Mon-Sat
+
+Emergency Security Issues: Email preferred for fastest response
+
+# ============================================
+# CANONICAL URL
+# ============================================
+
+Canonical: https://deweygolfcarts.com/security.txt
+
+Also available at:
+https://deweygolfcarts.com/.well-known/security.txt (if configured)
+
+# ============================================
+# POLICY INFORMATION
+# ============================================
+
+Effective Date: 2025-09-30
+Last Updated: 2025-09-30
+Next Review: 2026-01-01
+Version: 1.0
+
+This security policy may be updated periodically.
+Check the "Last Updated" date for the most current version.
+
+# ============================================
+# THANK YOU
+# ============================================
+
+Thank you for helping keep Dewey Golf Carts and our customers safe.
+Your responsible security research is valued and appreciated.
+
+Report vulnerabilities: info@deweygolfcarts.com (Subject: SECURITY)

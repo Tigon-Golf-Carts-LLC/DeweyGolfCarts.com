@@ -3,313 +3,611 @@
   
   <!-- Main Pages -->
   <url>
-    <loc>https://carbongolfcarts.com/</loc>
+    <loc>https://deweygolfcarts.com/</loc>
     <priority>1.0</priority>
     <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/Lehigh%20County%20Golf%20Carts_1753721745051.png</image:loc>
-      <image:title>Lehigh County Golf Carts Logo</image:title>
-      <image:caption>Premier electric golf cart dealership in Lehigh County, Pennsylvania</image:caption>
-    </image:image>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/inventory</loc>
+    <loc>https://deweygolfcarts.com/inventory</loc>
     <priority>0.9</priority>
-    <changefreq>daily</changefreq>
-    <lastmod>2025-01-29</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://carbongolfcarts.com/rentals</loc>
-    <priority>0.8</priority>
     <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/services</loc>
+    <loc>https://deweygolfcarts.com/rentals</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/services</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/about</loc>
+    <loc>https://deweygolfcarts.com/about</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/contact</loc>
+    <loc>https://deweygolfcarts.com/contact</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/showroom</loc>
+    <loc>https://deweygolfcarts.com/showroom</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/financing</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/eco-impact</loc>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/thank-you</loc>
+    <priority>0.3</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <!-- Brand Pages -->
   <url>
-    <loc>https://carbongolfcarts.com/denago</loc>
+    <loc>https://deweygolfcarts.com/denago</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/evolution</loc>
+    <loc>https://deweygolfcarts.com/evolution</loc>
     <priority>0.9</priority>
     <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
+  <!-- Delaware County Landing Pages -->
   <url>
-    <loc>https://carbongolfcarts.com/eco-impact</loc>
+    <loc>https://deweygolfcarts.com/new-castle-county-golf-carts</loc>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
-  <!-- Vehicle Detail Pages - 37 Vehicles -->
-  <!-- DENAGO Vehicles -->
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/denago-ev-city</loc>
+    <loc>https://deweygolfcarts.com/kent-county-golf-carts</loc>
     <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county-delaware</loc>
+    <priority>0.9</priority>
     <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/DENAGONEVCITY_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV CITY Golf Cart - $15,000</image:title>
-      <image:caption>Urban electric golf cart with street-legal capabilities</image:caption>
-    </image:image>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
+  <!-- Sussex County Municipality Pages - All 25 Towns -->
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/denago-ev-nomad</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/bethany-beach</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/DENAGONEVNOMAD_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV NOMAD Golf Cart - $8,495</image:title>
-      <image:caption>Versatile electric golf cart for any terrain</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/denago-ev-nomad-xl</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/bethel</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV NOMAD XL Golf Cart - $8,495</image:title>
-      <image:caption>Extended range electric golf cart</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/denago-ev-rover-xl</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/blades</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV ROVER XL Golf Cart - $9,995</image:title>
-      <image:caption>Heavy-duty electric golf cart</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/denago-ev-rover-xl6</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/bridgeville</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/DENAGONEVROVERXL6_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV ROVER XL6 Golf Cart - $11,995</image:title>
-      <image:caption>6-passenger electric golf cart</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/denago-ev-rover-xxl</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/dagsboro</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/DENAGONEVROVERXXL_1751893047473_1753135231313.jpg</image:loc>
-      <image:title>DENAGO EV ROVER XXL Golf Cart - $11,995</image:title>
-      <image:caption>Extra large electric golf cart</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
-  <!-- Evolution Vehicles -->
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/evolution-carrier-6-plus</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/delmar</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg</image:loc>
-      <image:title>Evolution Carrier 6 Plus Golf Cart - $9,595</image:title>
-      <image:caption>6-passenger utility golf cart</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/evolution-carrier-8-plus</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/dewey-beach</loc>
+    <priority>0.9</priority>
+    <changefreq>weekly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/ellendale</loc>
     <priority>0.8</priority>
-    <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/EVOLUTIONCARRIER8PLUS_1751893115779_1753135231314.jpg</image:loc>
-      <image:title>Evolution Carrier 8 Plus Golf Cart - $13,995</image:title>
-      <image:caption>8-passenger utility golf cart</image:caption>
-    </image:image>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
-  <!-- Add remaining Evolution vehicles with proper URLs and metadata -->
   <url>
-    <loc>https://carbongolfcarts.com/vehicle/evolution-d6-max-xt4</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/fenwick-island</loc>
     <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/frankford</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/georgetown</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/greenwood</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/henlopen-acres</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/laurel</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/lewes</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/milford</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/millsboro</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/millville</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/milton</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/ocean-view</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/sussex-county/rehoboth-beach</loc>
+    <priority>0.9</priority>
     <changefreq>weekly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-    <image:image>
-      <image:loc>https://carbongolfcarts.com/attached_assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg</image:loc>
-      <image:title>Evolution D6 Max XT4 Golf Cart - $15,595</image:title>
-      <image:caption>4-passenger D6 Max with XT performance package</image:caption>
-    </image:image>
-  </url>
-  
-  <!-- Lehigh County Municipality Pages -->
-  <url>
-    <loc>https://carbongolfcarts.com/towns/allentown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/bethlehem</loc>
-    <priority>0.7</priority>
+    <loc>https://deweygolfcarts.com/sussex-county/seaford</loc>
+    <priority>0.8</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/emmaus</loc>
-    <priority>0.7</priority>
+    <loc>https://deweygolfcarts.com/sussex-county/selbyville</loc>
+    <priority>0.8</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/catasauqua</loc>
-    <priority>0.7</priority>
+    <loc>https://deweygolfcarts.com/sussex-county/slaughter-beach</loc>
+    <priority>0.8</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/coopersburg</loc>
+    <loc>https://deweygolfcarts.com/sussex-county/south-bethany</loc>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <!-- New Castle County Municipality Pages -->
+  <url>
+    <loc>https://deweygolfcarts.com/arden-golf-carts</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/alburtis</loc>
+    <loc>https://deweygolfcarts.com/ardencroft-golf-carts</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/coplay</loc>
+    <loc>https://deweygolfcarts.com/ardentown-golf-carts</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/towns/macungie</loc>
+    <loc>https://deweygolfcarts.com/bellefonte-golf-carts</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
-  </url>
-  
-  <!-- Rental Pages for Major Municipalities -->
-  <url>
-    <loc>https://carbongolfcarts.com/rentals/allentown</loc>
-    <priority>0.7</priority>
-    <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/rentals/bethlehem</loc>
+    <loc>https://deweygolfcarts.com/clayton-golf-carts</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/rentals/emmaus</loc>
+    <loc>https://deweygolfcarts.com/delaware-city-golf-carts</loc>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/elsmere-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/middletown-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/new-castle-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/newark-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/newport-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/odessa-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/smyrna-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/townsend-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/wilmington-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <!-- Kent County Municipality Pages -->
+  <url>
+    <loc>https://deweygolfcarts.com/bowers-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/camden-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/cheswold-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/dover-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/farmington-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/felton-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/frederica-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/harrington-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/hartly-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/houston-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/kenton-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/leipsic-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/little-creek-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/magnolia-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/milford-golf-carts-kent</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/viola-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/woodside-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/wyoming-golf-carts</loc>
+    <priority>0.7</priority>
+    <changefreq>monthly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <!-- Policy Pages -->
   <url>
-    <loc>https://carbongolfcarts.com/policies/terms-conditions</loc>
+    <loc>https://deweygolfcarts.com/policies/terms-conditions</loc>
     <priority>0.5</priority>
     <changefreq>yearly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/policies/privacy-policy</loc>
+    <loc>https://deweygolfcarts.com/policies/return-policy</loc>
     <priority>0.5</priority>
     <changefreq>yearly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/policies/return-policy</loc>
+    <loc>https://deweygolfcarts.com/policies/delivery-policy</loc>
     <priority>0.5</priority>
     <changefreq>yearly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/policies/delivery-policy</loc>
+    <loc>https://deweygolfcarts.com/policies/rental-policy</loc>
     <priority>0.5</priority>
     <changefreq>yearly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/policies/rental-policy</loc>
+    <loc>https://deweygolfcarts.com/policies/storage-policy</loc>
     <priority>0.5</priority>
     <changefreq>yearly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
   </url>
   
   <url>
-    <loc>https://carbongolfcarts.com/thank-you</loc>
-    <priority>0.3</priority>
+    <loc>https://deweygolfcarts.com/policies/publishing-policy</loc>
+    <priority>0.5</priority>
     <changefreq>yearly</changefreq>
-    <lastmod>2025-01-29</lastmod>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/policies/feedback-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/policies/corrections-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/policies/diversity-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/policies/ethics-policy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/policies/staffing-report</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/privacy</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://deweygolfcarts.com/terms</loc>
+    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <lastmod>2025-09-30</lastmod>
   </url>
 
 </urlset>

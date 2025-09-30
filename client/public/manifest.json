@@ -1,0 +1,91 @@
+{
+  "name": "Dewey Golf Carts - Sussex County Delaware's Premier Golf Cart Dealer",
+  "short_name": "Dewey Golf Carts",
+  "description": "Sussex County Delaware's premier electric golf cart dealership serving all 25 municipalities. DENAGO and EVOLUTION sales, rentals, and service. Beach-focused expertise.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0e2e55",
+  "background_color": "#ffffff",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["business", "automotive", "shopping", "lifestyle"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "View Inventory",
+      "short_name": "Inventory",
+      "description": "Browse our complete DENAGO and EVOLUTION golf cart inventory",
+      "url": "/inventory",
+      "icons": [
+        {
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Golf Cart Rentals",
+      "short_name": "Rentals",
+      "description": "Rent golf carts for beach vacation - daily, weekly, seasonal",
+      "url": "/rentals",
+      "icons": [
+        {
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Contact Us",
+      "short_name": "Contact",
+      "description": "Get in touch with Dewey Golf Carts - Sales, rentals, service",
+      "url": "/contact",
+      "icons": [
+        {
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Sussex County Towns",
+      "short_name": "Locations",
+      "description": "View golf cart services for all 25 Sussex County municipalities",
+      "url": "/sussex-county-delaware",
+      "icons": [
+        {
+          "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "iarc_rating_id": "",
+  "serviceworker": {
+    "src": "/sw.js",
+    "scope": "/",
+    "use_cache": true
+  }
+}

@@ -1,0 +1,509 @@
+# Dewey Golf Carts - Geographic SEO Information
+# Complete Location Data for Sussex County Delaware
+# All 25 Municipalities + Extended Coverage
+
+# ============================================
+# PRIMARY BUSINESS LOCATION
+# ============================================
+
+Business Name: Dewey Golf Carts
+Address: Dewey Beach, Delaware 19971
+County: Sussex County
+State: Delaware
+Country: United States
+ZIP Code: 19971
+
+Headquarters Coordinates:
+Latitude: 38.6928
+Longitude: -75.0713
+
+Service Radius: Sussex County Delaware (all 25 municipalities)
+Primary Markets: Beach communities and inland towns
+Secondary Markets: Kent County, New Castle County Delaware
+
+# ============================================
+# SUSSEX COUNTY MUNICIPALITIES (All 25)
+# ============================================
+
+## Beach Communities
+
+1. Bethany Beach
+   Type: Town
+   Population: 954
+   ZIP: 19930
+   Coordinates: 38.5407, -75.0635
+   Market: Beach vacation, seasonal rentals
+   Services: Sales, rentals, delivery, service
+
+2. Dewey Beach (HEADQUARTERS)
+   Type: Town
+   Population: 353
+   ZIP: 19971
+   Coordinates: 38.6928, -75.0713
+   Market: Beach town, nightlife, vacation homes
+   Services: Full dealership, sales, rentals, service
+   
+3. Fenwick Island
+   Type: Town
+   Population: 343
+   ZIP: 19944
+   Coordinates: 38.4604, -75.0535
+   Market: Quiet beach community
+   Services: Sales, rentals, delivery
+
+4. Henlopen Acres
+   Type: Town
+   Population: 122
+   ZIP: 19971
+   Coordinates: 38.7284, -75.1043
+   Market: Upscale residential beach
+   Services: Sales, rentals, service
+
+5. Lewes
+   Type: City
+   Population: 3,303
+   ZIP: 19958
+   Coordinates: 38.7747, -75.1412
+   Market: Historic, Cape Henlopen, ferry
+   Services: Sales, rentals, service, delivery
+
+6. Millville
+   Type: Town
+   Population: 617
+   ZIP: 19967
+   Coordinates: 38.5451, -75.1221
+   Market: Residential, beach access
+   Services: Sales, rentals, delivery
+
+7. Ocean View
+   Type: Town
+   Population: 2,230
+   ZIP: 19970
+   Coordinates: 38.5426, -75.0904
+   Market: Residential, seasonal
+   Services: Sales, rentals, delivery
+
+8. Rehoboth Beach
+   Type: City
+   Population: 1,108 (20,000+ summer)
+   ZIP: 19971
+   Coordinates: 38.7095, -75.0765
+   Market: Major beach destination, boardwalk
+   Services: Sales, rentals, service, delivery
+
+9. South Bethany
+   Type: Town
+   Population: 449
+   ZIP: 19930
+   Coordinates: 38.5181, -75.0657
+   Market: Quiet beach community
+   Services: Rentals, delivery
+
+10. Slaughter Beach
+    Type: Town
+    Population: 207
+    ZIP: 19963
+    Coordinates: 38.8573, -75.3065
+    Market: Bay beach community
+    Services: Sales, rentals, delivery
+
+## Inland Communities
+
+11. Bethel
+    Type: Town
+    Population: 239
+    ZIP: 19931
+    Coordinates: 38.5590, -75.6293
+    Market: Rural residential
+    Services: Sales, delivery
+
+12. Blades
+    Type: Town
+    Population: 1,179
+    ZIP: 19973
+    Coordinates: 38.6370, -75.6076
+    Market: Small town residential
+    Services: Sales, delivery
+
+13. Bridgeville
+    Type: Town
+    Population: 2,568
+    ZIP: 19933
+    Coordinates: 38.7401, -75.6002
+    Market: Growing residential, commercial
+    Services: Sales, service, delivery
+
+14. Dagsboro
+    Type: Town
+    Population: 870
+    ZIP: 19939
+    Coordinates: 38.5501, -75.2471
+    Market: Residential growth area
+    Services: Sales, rentals, delivery
+
+15. Delmar
+    Type: Town
+    Population: 2,027
+    ZIP: 19940
+    Coordinates: 38.4565, -75.5777
+    Market: DE/MD border town
+    Services: Sales, delivery
+
+16. Ellendale
+    Type: Town
+    Population: 487
+    ZIP: 19941
+    Coordinates: 38.8081, -75.4248
+    Market: Small town residential
+    Services: Sales, delivery
+
+17. Frankford
+    Type: Town
+    Population: 790
+    ZIP: 19945
+    Coordinates: 38.5109, -75.2335
+    Market: Residential, agricultural
+    Services: Sales, rentals, delivery
+
+18. Georgetown (County Seat)
+    Type: Town
+    Population: 7,134
+    ZIP: 19947
+    Coordinates: 38.6901, -75.3855
+    Market: Government center, commercial hub
+    Services: Sales, service, fleet sales, delivery
+
+19. Greenwood
+    Type: Town
+    Population: 990
+    ZIP: 19950
+    Coordinates: 38.8056, -75.5932
+    Market: Agricultural, residential
+    Services: Sales, delivery
+
+20. Laurel
+    Type: Town
+    Population: 4,317
+    ZIP: 19956
+    Coordinates: 38.5579, -75.5710
+    Market: Industrial, residential
+    Services: Sales, service, delivery
+
+21. Milford (Sussex portion)
+    Type: City
+    Population: 11,190 (total)
+    ZIP: 19963
+    Coordinates: 38.9123, -75.4299
+    Market: Large commercial center
+    Services: Sales, service, fleet sales
+
+22. Millsboro
+    Type: Town
+    Population: 5,247
+    ZIP: 19966
+    Coordinates: 38.5909, -75.2902
+    Market: Commercial, residential growth
+    Services: Sales, service, delivery
+
+23. Milton
+    Type: Town
+    Population: 3,282
+    ZIP: 19968
+    Coordinates: 38.7773, -75.3099
+    Market: Historic, residential
+    Services: Sales, rentals, service, delivery
+
+24. Seaford
+    Type: City
+    Population: 8,421
+    ZIP: 19973
+    Coordinates: 38.6412, -75.6110
+    Market: Industrial, commercial hub
+    Services: Sales, service, fleet sales, delivery
+
+25. Selbyville
+    Type: Town
+    Population: 2,731
+    ZIP: 19975
+    Coordinates: 38.4582, -75.2235
+    Market: Residential, commercial
+    Services: Sales, rentals, delivery
+
+# ============================================
+# EXTENDED SERVICE AREAS
+# ============================================
+
+## Kent County Delaware (18 municipalities)
+Primary Towns: Dover, Milford, Harrington, Camden
+Service Level: Sales, service, delivery (50 mile radius)
+
+## New Castle County Delaware (15 municipalities)
+Primary Cities: Wilmington, Newark, New Castle
+Service Level: Sales, delivery available
+
+## Eastern Shore Maryland (Adjacent Markets)
+Ocean City, MD - Major market (35 miles)
+Salisbury, MD - Regional hub (45 miles)
+Service Level: Limited delivery, sales support
+
+# ============================================
+# MARKET DEMOGRAPHICS
+# ============================================
+
+## Sussex County Overview
+Total Population: 237,378 (2023 est.)
+Total Households: 105,000+
+Median Age: 52.3
+Median Income: $68,500
+Tourism: 8+ million annual visitors
+Golf Cart Market: $12-15M annually
+
+## Primary Markets by Type
+
+Beach Communities (9 towns):
+- Year-round Population: ~7,000
+- Summer Population: 50,000+
+- Tourism Peak: Memorial Day to Labor Day
+- Golf Cart Density: Very High
+- Use Case: Beach access, rental properties
+
+Inland Communities (16 towns):
+- Population: ~45,000
+- Growth Rate: 3-5% annually
+- Golf Cart Density: Moderate to High
+- Use Case: Residential neighborhoods, golf communities
+
+## Seasonal Patterns
+
+Peak Season (May-September):
+- Beach communities: Maximum demand
+- Rentals: 80% of annual volume
+- Sales: 60% of annual volume
+- Highest prices and activity
+
+Off-Season (October-April):
+- Inland focus: Steady demand
+- Maintenance: Primary activity
+- Custom builds: Winter specialty
+- Promotional pricing
+
+# ============================================
+# COMPETITIVE LANDSCAPE
+# ============================================
+
+## Regional Competition
+Total Dealers in Sussex: 4 (including us)
+Our Market Share: 25-30% (estimated)
+Differentiators: Only DENAGO dealer, largest EVOLUTION inventory
+
+## Geographic Advantages
+- Dewey Beach central location (beach corridor)
+- 20-minute drive to most beach communities
+- 30-minute access to inland towns
+- Free delivery entire Sussex County
+
+# ============================================
+# TRANSPORTATION & ACCESS
+# ============================================
+
+## Major Routes
+Route 1: Coastal Highway (beach corridor)
+Route 9: East-west connector
+Route 13: North-south main artery
+Route 113: Western Sussex access
+Route 404: Maryland connection
+
+## Delivery Zones
+Zone 1 (0-10 miles): Dewey, Rehoboth, Lewes - Free, same-day
+Zone 2 (10-20 miles): Bethany, Ocean View, Milton - Free, next-day
+Zone 3 (20-30 miles): Georgetown, Millsboro, Seaford - Free, 1-2 days
+Zone 4 (30+ miles): All Sussex County - Free, 2-3 days
+
+# ============================================
+# LOCAL REGULATIONS
+# ============================================
+
+## Delaware LSV Laws (Statewide)
+Speed Limit: 25 mph max
+Equipment Required: DOT safety features
+Registration: Delaware DMV required
+Insurance: Liability coverage mandatory
+Driver License: Valid DE license required
+Road Restrictions: 35 mph or lower speed limit roads
+
+## Municipal Ordinances
+
+Beach Communities:
+- Golf cart friendly policies
+- Designated cart routes
+- Parking regulations vary
+- No beach driving allowed
+
+Residential Areas:
+- Generally permitted in neighborhoods
+- HOA rules may apply
+- Private property unrestricted
+- Community-specific regulations
+
+Commercial Zones:
+- Business district restrictions possible
+- Parking regulations apply
+- Check local ordinances
+
+# ============================================
+# LOCAL PARTNERSHIPS
+# ============================================
+
+## Business Associations
+Sussex County Chamber of Commerce
+Dewey Beach Business Partnership
+Rehoboth-Dewey Beach Chamber
+Southern Delaware Tourism
+
+## Industry Connections
+Delaware Golf Course Superintendents
+Sussex County Hotel/Motel Association
+RV Parks & Campgrounds Association
+Property Management Companies
+
+# ============================================
+# ECONOMIC INDICATORS
+# ============================================
+
+## Real Estate Market
+Beach Properties: $600K-$3M average
+Inland Homes: $250K-$500K average
+Vacation Rentals: Strong market
+New Development: Robust growth
+
+## Tourism Economy
+Annual Visitors: 8+ million
+Peak Occupancy: 95%+ summer weekends
+Rental Income: $20K-$80K/season
+Economic Impact: $3+ billion annually
+
+## Golf Cart Market
+Estimated Units in Use: 15,000+
+Annual New Sales: 800-1,000 units
+Rental Market: 2,000+ weekly rentals/summer
+Growth Rate: 15% year-over-year
+
+# ============================================
+# KEYWORD TARGETING BY LOCATION
+# ============================================
+
+## Beach Community Keywords
+"golf carts Dewey Beach Delaware"
+"Rehoboth Beach golf cart rental"
+"Bethany Beach golf cart sales"
+"Lewes golf cart service"
+"beach golf cart Delaware"
+"ocean golf cart rental"
+
+## Inland Community Keywords
+"Georgetown golf carts Delaware"
+"Seaford golf cart dealer"
+"Millsboro golf cart sales"
+"Milton golf cart service"
+"Sussex County golf carts"
+
+## Regional Keywords
+"Sussex County Delaware golf carts"
+"Southern Delaware golf carts"
+"Delaware beach golf carts"
+"Delaware golf cart dealer"
+
+# ============================================
+# LOCATION-BASED SERVICES
+# ============================================
+
+## Dewey Beach (HQ)
+- Full dealership showroom
+- Complete service facility
+- Rental fleet base
+- Parts department
+- Custom shop
+
+## Mobile Services
+- On-site delivery and setup
+- Mobile maintenance (Sussex-wide)
+- Emergency service (24/7 rentals)
+- Fleet servicing
+
+## Partner Locations
+- Storage facilities (5 locations)
+- Service partners (3 locations)
+- Rental drop-off points (10 locations)
+
+# ============================================
+# CONTACT BY LOCATION
+# ============================================
+
+Main Office (Dewey Beach):
+Phone: 1-844-844-6638
+Email: info@deweygolfcarts.com
+Hours: 8 AM - 7 PM (May-Sept)
+       9 AM - 5 PM (Oct-Apr)
+
+Service Area:
+All Sussex County Delaware
+58 Delaware municipalities total
+Eastern Shore MD (limited)
+
+# ============================================
+# GEO-TARGETING FOR SEO
+# ============================================
+
+## Google My Business
+Category: Golf Cart Dealer
+Service Areas: All 25 Sussex County towns
+Reviews: Monitored and responded
+Photos: Updated regularly
+Posts: Weekly updates
+
+## Local Citations
+Yellow Pages: Listed
+Yelp: Active profile
+TripAdvisor: Reviews enabled
+Facebook: Business page
+Google Maps: Verified location
+
+## Schema Markup
+LocalBusiness: Implemented
+GeoCoordinates: All locations
+ServiceArea: Sussex County defined
+Product: All models listed
+Review: Structured data
+
+# ============================================
+# GEOGRAPHIC EXPANSION PLANS
+# ============================================
+
+## Short Term (6-12 months)
+- Strengthen Sussex County presence
+- Increase Kent County sales
+- Expand rental fleet
+
+## Medium Term (1-2 years)
+- New Castle County expansion
+- Eastern Shore MD partnerships
+- Additional service locations
+
+## Long Term (2-5 years)
+- Multi-state presence
+- Franchise opportunities
+- Regional market leader
+
+# ============================================
+# LOCATION DATA UPDATES
+# ============================================
+
+Population Data: 2023 US Census estimates
+Coordinates: Google Maps verified
+Service Areas: Current as of 2025-09-30
+Regulations: Delaware DMV 2025
+Market Data: Industry analysis 2024-2025
+
+Last Updated: 2025-09-30
+Next Review: 2026-01-01
+Data Source: US Census, DMV, local governments

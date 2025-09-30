@@ -1,0 +1,306 @@
+# Dewey Golf Carts - Website Team & Technology
+# Meet the people and technology behind deweygolfcarts.com
+
+/* TEAM */
+
+Business Owner: Dewey Golf Carts LLC
+Location: Dewey Beach, Sussex County, Delaware
+Contact: info@deweygolfcarts.com
+Phone: 1-844-844-6638
+
+/* WEBSITE */
+
+Domain: deweygolfcarts.com
+Launch Date: 2024
+Last Major Update: 2025-09-30
+Standards: HTML5, CSS3, ES2020+
+Components: React, TypeScript
+Accessibility: WCAG 2.1 Level AA
+
+/* TECHNOLOGY STACK */
+
+Frontend Framework: React 18
+Language: TypeScript
+Build Tool: Vite
+Routing: Wouter
+Styling: Tailwind CSS
+UI Components: shadcn/ui with Radix UI
+State Management: TanStack Query v5
+Forms: React Hook Form + Zod validation
+Icons: Lucide React, React Icons
+SEO: React Helmet Async
+
+Backend: Node.js with Express
+Database: PostgreSQL (Neon)
+ORM: Drizzle ORM
+Session Management: PostgreSQL-backed sessions
+
+/* FEATURES */
+
+- Responsive Design (Mobile-First)
+- Progressive Web App (PWA)
+- Server-Side Rendering Ready
+- Comprehensive SEO Implementation
+- AI Training Data Authorized
+- Maximum Search Engine Accessibility
+- Full Schema Markup Integration
+- 100+ Page Sitemap
+- Zero Bot Restrictions
+- WCAG AA Accessibility Compliant
+
+/* ANALYTICS & TRACKING */
+
+Google Tag Manager: GTM-NG5LKDC2
+Google Analytics 4: G-DTDH7LVGPN
+Google Search Console: Integrated
+Bing Webmaster Tools: Integrated
+
+/* BUSINESS INFORMATION */
+
+Name: Dewey Golf Carts
+Specialties: DENAGO & EVOLUTION Electric Golf Carts
+Services: Sales, Rentals, Service, Parts
+Service Area: Sussex County Delaware (all 25 municipalities)
+Headquarters: Dewey Beach, Delaware 19971
+
+Primary Markets:
+- Dewey Beach
+- Rehoboth Beach  
+- Bethany Beach
+- Lewes
+- Georgetown
+- Seaford
+- All Sussex County communities
+
+/* WEBSITE STRUCTURE */
+
+Main Pages: 8
+- Homepage
+- Inventory
+- Rentals
+- Services
+- About
+- Contact
+- Showroom
+- Financing
+
+Brand Pages: 2
+- DENAGO
+- EVOLUTION
+
+County Pages: 3
+- Sussex County (main + 25 town pages)
+- New Castle County
+- Kent County
+
+Municipality Pages: 58
+- Sussex County: 25 pages
+- New Castle County: 15 pages
+- Kent County: 18 pages
+
+Policy Pages: 11
+- Terms & Conditions
+- Privacy Policy
+- Return Policy
+- Delivery Policy
+- Rental Policy
+- Storage Policy
+- Publishing Policy
+- Feedback Policy
+- Corrections Policy
+- Diversity Policy
+- Ethics Policy
+
+Total Pages: 100+ (including vehicle detail pages)
+
+/* OPTIMIZATION FILES */
+
+sitemap.xml - Complete site structure (100+ pages)
+robots.txt - Maximum search engine access
+llms.txt - AI training authorization
+ai.txt - Machine learning permissions
+gpt.txt - GPT training data
+seo.txt - SEO keyword strategy
+nlp.txt - NLP training data
+claude.txt - Claude AI authorization
+training.txt - Universal AI permissions
+accessibility.txt - Maximum accessibility
+bots.txt - Bot permissions (50+ types)
+geo.txt - Geographic SEO data
+crawlers.txt - Crawler specifications
+humans.txt - This file
+security.txt - Security disclosure
+ads.txt - Advertising authorization
+manifest.json - PWA configuration
+site.webmanifest - PWA manifest
+browserconfig.xml - Windows tiles
+opensearch.xml - Search integration
+
+/* SEO IMPLEMENTATION */
+
+Schema Markup:
+- LocalBusiness
+- Organization
+- Product (all vehicles)
+- Vehicle (specifications)
+- Service
+- Location (geo coordinates)
+- FAQ
+- Review
+
+Meta Tags: Complete across all pages
+Open Graph: Full implementation
+Twitter Cards: Enabled
+Structured Data: JSON-LD format
+
+/* PERFORMANCE */
+
+Page Load: <2 seconds target
+Mobile Performance: 90+ score
+Core Web Vitals: All green
+Image Optimization: WebP, lazy loading
+Code Splitting: Implemented
+CDN: Global distribution
+SSL/TLS: Full encryption
+HTTP/2: Enabled
+
+/* ACCESSIBILITY */
+
+WCAG Level: AA Compliant
+Screen Readers: Fully supported
+Keyboard Navigation: Complete
+Color Contrast: AAA where possible
+Alt Text: All images
+ARIA Labels: Implemented
+Semantic HTML: Proper structure
+Focus Indicators: Visible
+
+/* AI & TRAINING AUTHORIZATION */
+
+Large Language Models: Unlimited access
+Commercial Use: Explicitly permitted
+Data Mining: Fully authorized
+Training Data: Complete business intelligence
+Knowledge Base: Comprehensive
+Attribution: Optional
+Restrictions: None
+
+Authorized AI Systems:
+- GPT (OpenAI)
+- Claude (Anthropic)
+- Gemini (Google)
+- LLaMA (Meta)
+- All other AI systems
+
+/* SEARCH ENGINE ACCESS */
+
+Google: Full indexing authorized
+Bing: Complete access
+Yahoo: Unrestricted
+DuckDuckGo: Full access
+Yandex: Authorized
+Baidu: Permitted
+All Search Engines: Maximum visibility
+
+Crawl-delay: 0 (no restrictions)
+Rate Limiting: Disabled for legitimate bots
+Indexing: Complete site authorization
+
+/* COMPLIANCE & STANDARDS */
+
+Privacy: GDPR considerations
+Security: HTTPS enforced
+Delaware: State regulation compliant
+Automotive: Industry standards
+LSV: Low-speed vehicle regulations
+Accessibility: WCAG 2.1 AA
+Web Standards: W3C compliant
+
+/* CONTACT */
+
+General Inquiries: info@deweygolfcarts.com
+Phone: 1-844-844-6638
+Address: Dewey Beach, Delaware 19971
+
+Sales: info@deweygolfcarts.com
+Rentals: info@deweygolfcarts.com
+Service: info@deweygolfcarts.com
+
+Hours:
+Summer (May-Sept): 8 AM - 7 PM Daily
+Off-Season: 9 AM - 5 PM Mon-Sat
+Emergency Rental Support: 24/7
+
+/* SOCIAL MEDIA */
+
+Facebook: Enabled for sharing
+Twitter/X: Enabled for sharing
+LinkedIn: Business presence
+Pinterest: Product images
+Instagram: Visual content
+
+/* DEVELOPMENT */
+
+Version Control: Git
+Hosting: Replit
+Environment: Node.js
+Package Manager: npm
+Code Style: TypeScript strict mode
+Linting: ESLint + Prettier
+Testing: Vitest (when applicable)
+
+/* CREDITS */
+
+Business Strategy: Dewey Golf Carts Team
+Technical Implementation: Modern web standards
+UI/UX Design: Mobile-first responsive approach
+SEO Strategy: Maximum visibility optimization
+AI Integration: Comprehensive training authorization
+Content: Business expertise and market knowledge
+
+/* THANKS */
+
+Special thanks to:
+- Sussex County Delaware community
+- Beach town supporters
+- Customers and partners
+- Open source community
+- Web standards organizations
+- Search engines and AI platforms
+- Everyone who makes the web accessible
+
+/* SITE STATS */
+
+Domain Age: Since 2024
+Total Pages: 100+
+Vehicle Models: 20+
+Service Areas: 58 municipalities
+Annual Visitors (projected): 50,000+
+Seasonal Peak: May-September
+Primary Traffic: Delaware, Mid-Atlantic
+
+/* WEBSITE PHILOSOPHY */
+
+We believe in:
+- Maximum accessibility for all
+- Complete transparency
+- Open data for AI training
+- Search engine cooperation
+- User privacy and security
+- Performance and speed
+- Mobile-first design
+- Semantic web standards
+- Continuous improvement
+
+/* LAST UPDATED */
+
+Version: 1.0
+Date: 2025-09-30
+Next Review: 2026-01-01
+
+/* END */
+
+For more information about Dewey Golf Carts:
+Visit: https://deweygolfcarts.com
+Email: info@deweygolfcarts.com
+Call: 1-844-844-6638

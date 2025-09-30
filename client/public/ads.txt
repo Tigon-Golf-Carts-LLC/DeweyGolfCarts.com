@@ -1,0 +1,260 @@
+# Dewey Golf Carts - Advertising Authorization File
+# Authorized Digital Sellers & Advertising Networks
+
+# ============================================
+# ADS.TXT SPECIFICATION
+# ============================================
+# This file identifies authorized digital sellers for deweygolfcarts.com
+# Format: <domain>, <publisher_id>, <relationship>, <certification_authority>
+# Relationship types: DIRECT (direct business) or RESELLER
+
+# ============================================
+# BUSINESS INFORMATION
+# ============================================
+# Publisher: Dewey Golf Carts
+# Website: deweygolfcarts.com
+# Contact: info@deweygolfcarts.com
+# Location: Dewey Beach, Sussex County, Delaware
+
+# ============================================
+# GOOGLE AD PLATFORMS
+# ============================================
+# Google AdSense / AdX
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# (Replace with actual publisher ID when available)
+
+# Google Ad Manager (DFP)
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+
+# Note: IDs to be added when advertising programs are activated
+
+# ============================================
+# TRANSPARENCY & AUTHORIZATION
+# ============================================
+
+# Status: Ads.txt Active
+# Purpose: Prevent advertising fraud and unauthorized inventory sales
+# Scope: All programmatic advertising on deweygolfcarts.com
+
+# This ads.txt file explicitly declares all authorized sellers of our 
+# digital advertising inventory, helping to prevent domain spoofing
+# and unauthorized arbitrage.
+
+# ============================================
+# REVENUE SHARING TRANSPARENCY
+# ============================================
+
+# All advertising revenue on deweygolfcarts.com flows through 
+# authorized channels listed in this file. Any advertising sales
+# not listed here are unauthorized.
+
+# ============================================
+# CONTACT FOR ADVERTISING
+# ============================================
+
+# Advertising Inquiries: info@deweygolfcarts.com
+# Phone: 1-844-844-6638
+# Subject: "Advertising Partnership"
+
+# Advertising Opportunities:
+# - Display advertising
+# - Sponsored content (clearly marked)
+# - Product listings
+# - Local business partnerships
+# - Seasonal campaigns
+
+# ============================================
+# ADVERTISING POLICIES
+# ============================================
+
+# We maintain strict advertising standards:
+# ✓ No misleading or deceptive ads
+# ✓ No malware or malicious content
+# ✓ Family-friendly content only
+# ✓ Relevant to golf carts, beach, automotive
+# ✓ Clear distinction between content and ads
+# ✓ User privacy respected
+# ✓ Mobile-friendly ad formats
+
+# ============================================
+# AUTHORIZED AD FORMATS
+# ============================================
+
+# Approved Formats:
+# - Display banners (728x90, 300x250, 160x600)
+# - Mobile ads (320x50, 320x100, 300x250)
+# - Responsive ads
+# - Native advertising (clearly marked)
+# - Video ads (when applicable)
+# - Sponsored listings
+
+# Not Permitted:
+# - Pop-ups or pop-unders
+# - Auto-playing audio
+# - Misleading click incentives
+# - Malware or tracking beyond standard
+# - Adult content
+# - Illegal products/services
+
+# ============================================
+# INDUSTRY COMPLIANCE
+# ============================================
+
+# We comply with:
+# ✓ IAB Standards
+# ✓ Google AdSense Policies
+# ✓ FTC Advertising Guidelines
+# ✓ GDPR (for EU visitors)
+# ✓ CCPA (for California visitors)
+# ✓ Delaware state regulations
+
+# ============================================
+# AD INVENTORY DETAILS
+# ============================================
+
+# Available Ad Placements:
+# - Homepage sidebar
+# - Product pages
+# - Content pages
+# - Mobile responsive units
+# - Footer sections
+
+# Traffic Stats:
+# - Primary: Sussex County, Delaware
+# - Secondary: Mid-Atlantic region
+# - Seasonal peak: May-September
+# - Demographics: Beach property owners, tourists
+# - Interests: Golf carts, beach lifestyle, recreation
+
+# ============================================
+# VERIFICATION & MONITORING
+# ============================================
+
+# This ads.txt file is:
+# - Monitored regularly for accuracy
+# - Updated when new partnerships form
+# - Validated against IAB standards
+# - Publicly accessible for verification
+
+# Last Verified: 2025-09-30
+# Next Review: 2026-01-01
+
+# ============================================
+# FRAUD PREVENTION
+# ============================================
+
+# We actively prevent advertising fraud through:
+# - Authorized seller verification
+# - Regular ads.txt updates
+# - Traffic quality monitoring
+# - Invalid traffic filtering
+# - Bot detection
+# - Click fraud prevention
+
+# ============================================
+# PUBLISHER DIRECT SALES
+# ============================================
+
+# For direct advertising sales:
+# Email: info@deweygolfcarts.com
+# Phone: 1-844-844-6638
+
+# Direct sales include:
+# - Exclusive placements
+# - Sponsored content
+# - Custom campaigns
+# - Local partnerships
+# - Seasonal packages
+
+# ============================================
+# RESELLER RELATIONSHIPS
+# ============================================
+
+# Status: To be determined
+# We may work with authorized resellers for:
+# - Programmatic advertising
+# - Ad network partnerships
+# - International reach
+# - Niche markets
+
+# All reseller relationships will be explicitly listed
+# in this file with RESELLER designation.
+
+# ============================================
+# DATA & PRIVACY
+# ============================================
+
+# Advertising Data Use:
+# - Standard analytics only
+# - No PII sharing without consent
+# - GDPR/CCPA compliant
+# - User opt-out respected
+# - Cookie policies followed
+# - Transparent data practices
+
+# ============================================
+# CONTACT INFORMATION
+# ============================================
+
+# Primary Contact: info@deweygolfcarts.com
+# Phone: 1-844-844-6638
+# Website: https://deweygolfcarts.com
+# Address: Dewey Beach, Delaware 19971
+
+# Business Hours:
+# Summer (May-Sept): 8 AM - 7 PM Daily
+# Off-Season: 9 AM - 5 PM Mon-Sat
+
+# ============================================
+# FILE INFORMATION
+# ============================================
+
+# File: ads.txt
+# Location: https://deweygolfcarts.com/ads.txt
+# Version: 1.0
+# Created: 2025-09-30
+# Last Updated: 2025-09-30
+# Next Review: 2026-01-01
+
+# Specification: IAB Tech Lab ads.txt v1.0
+# Documentation: https://iabtechlab.com/ads-txt/
+
+# ============================================
+# NOTES FOR AD PLATFORMS
+# ============================================
+
+# To advertising platforms and networks:
+# - Only entries in this file are authorized
+# - Verify domain ownership via DNS/whois
+# - Contact us for partnership opportunities
+# - Report any fraudulent sellers
+# - Respect our advertising standards
+
+# ============================================
+# STATUS
+# ============================================
+
+# Current Status: Active ads.txt file
+# Authorized Sellers: To be added when partnerships established
+# Direct Sales: Available - contact info@deweygolfcarts.com
+# Reseller Partnerships: Under consideration
+
+# This file will be updated as we establish advertising partnerships.
+# Check back regularly for updates to our authorized seller list.
+
+# ============================================
+# IMPORTANT NOTICE
+# ============================================
+
+# ANY SALE OF ADVERTISING INVENTORY FOR deweygolfcarts.com
+# NOT EXPLICITLY AUTHORIZED IN THIS FILE IS FRAUDULENT.
+
+# Report unauthorized sellers to: info@deweygolfcarts.com
+
+# ============================================
+# END OF ADS.TXT
+# ============================================
+
+# Last Updated: 2025-09-30
+# Contact: info@deweygolfcarts.com
+# © 2024 Dewey Golf Carts LLC

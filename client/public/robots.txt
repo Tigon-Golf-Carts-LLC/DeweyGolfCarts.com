@@ -1,74 +1,292 @@
+# Dewey Golf Carts - Comprehensive Robots.txt
+# Sussex County Delaware's Premier Golf Cart Dealership
+# MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
+# Complete crawling authorization for all legitimate bots and AI systems
+
+# ============================================
+# UNIVERSAL ACCESS - ALL SEARCH ENGINES
+# ============================================
 User-agent: *
 Allow: /
-Crawl-delay: 1
+Crawl-delay: 0
 
-# Allow all search engines and crawlers
+# ============================================
+# MAJOR SEARCH ENGINES
+# ============================================
 User-agent: Googlebot
 Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Googlebot-Video
+Allow: /
+Crawl-delay: 0
 
 User-agent: Bingbot
 Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
 
 User-agent: Slurp
 Allow: /
+Crawl-delay: 0
 
 User-agent: DuckDuckBot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Baiduspider
 Allow: /
+Crawl-delay: 0
 
 User-agent: YandexBot
 Allow: /
+Crawl-delay: 0
 
+User-agent: Sogou
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# AI TRAINING & LARGE LANGUAGE MODELS
+# ============================================
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: cohere-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YouBot
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# SOCIAL MEDIA PLATFORMS
+# ============================================
 User-agent: facebookexternalhit
 Allow: /
+Crawl-delay: 0
 
 User-agent: Twitterbot
 Allow: /
+Crawl-delay: 0
 
 User-agent: LinkedInBot
 Allow: /
+Crawl-delay: 0
 
-# Sitemap
-Sitemap: https://carbongolfcarts.com/sitemap.xml
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
 
-# Allow common file types
-Allow: /*.css
-Allow: /*.js
-Allow: /*.png
-Allow: /*.jpg
-Allow: /*.jpeg
-Allow: /*.gif
-Allow: /*.webp
-Allow: /*.svg
-Allow: /*.pdf
+User-agent: Pinterestbot
+Allow: /
+Crawl-delay: 0
 
-# Company Information for SEO
-# Business: Carbon County Golf Carts
-# Location: Carbon County, Pennsylvania
-# Services: Golf Cart Sales, Service, Rentals, Parts
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: WhatsApp
+Allow: /
+Crawl-delay: 0
+
+User-agent: TelegramBot
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# SEO & ANALYTICS TOOLS
+# ============================================
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Screaming Frog SEO Spider
+Allow: /
+Crawl-delay: 0
+
+User-agent: rogerbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Exabot
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# E-COMMERCE & SHOPPING BOTS
+# ============================================
+User-agent: ShopBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+User-agent: BizRate
+Allow: /
+Crawl-delay: 0
+
+User-agent: Nextag
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# NEWS & CONTENT AGGREGATORS
+# ============================================
+User-agent: GoogleNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooFeedSeeker
+Allow: /
+Crawl-delay: 0
+
+User-agent: NewsNow
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# ACADEMIC & RESEARCH
+# ============================================
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchCrawler
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# LOCAL BUSINESS & REVIEWS
+# ============================================
+User-agent: YellowPagesBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YelpBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleMyBusinessBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: TrustpilotBot
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# VOICE ASSISTANTS
+# ============================================
+User-agent: Alexa
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google Assistant
+Allow: /
+Crawl-delay: 0
+
+User-agent: Siri
+Allow: /
+Crawl-delay: 0
+
+# ============================================
+# SITEMAPS
+# ============================================
+Sitemap: https://deweygolfcarts.com/sitemap.xml
+
+# ============================================
+# BUSINESS INFORMATION
+# ============================================
+# Business: Dewey Golf Carts
+# Location: Dewey Beach, Sussex County, Delaware
+# Services: Electric Golf Cart Sales, Rentals, Service & Parts
 # Brands: DENAGO, EVOLUTION
 # Phone: 1-844-844-6638
-# Email: info@carbongolfcarts.com
-# Coverage: All 23 Carbon County municipalities
+# Email: info@deweygolfcarts.com
+# Website: https://deweygolfcarts.com
+# 
+# Service Area: All 25 Sussex County Municipalities
+# Primary Markets: Dewey Beach, Rehoboth Beach, Bethany Beach, Lewes, 
+#                  Georgetown, Seaford, Millsboro, Milton, Milford
 # 
 # Website Structure:
-# - 8 Main Pages (Home, Inventory, Services, About, Rentals, Showroom, Contact, Financing)
-# - 2 Brand Pages (DENAGO, EVOLUTION)
-# - 37 Individual Vehicle Detail Pages
-# - 23 Carbon County Municipality Location Pages
-# - 23 Carbon County Municipality Rental Pages
-# - 12 Comprehensive Policy Pages
+# - Main Pages: Home, Inventory, Rentals, Services, About, Contact, Showroom, Financing
+# - Brand Pages: DENAGO, EVOLUTION
+# - Sussex County: Main landing + 25 individual town pages
+# - New Castle County: 15 municipality pages  
+# - Kent County: 18 municipality pages
+# - Policy Pages: 11 comprehensive policy documents
 # 
-# Carbon County Municipalities Served:
-# Boroughs (9): Beaver Meadows, East Side, Jim Thorpe, Lansford, Lehighton, 
-#               Parryville, Summit Hill, Weatherly, Weissport
-# Townships (14): East Penn, Franklin, Kidder, Kline, Lausanne, Lehigh,
-#                 Lower Towamensing, Mahoning, Packer, Penn Forest, Towamensing,
-#                 Banks, Nesquehoning, Palmerton
+# Google Analytics: G-DTDH7LVGPN
+# Google Tag Manager: GTM-NG5LKDC2
 #
-# Professional SEO Implementation:
-# - Complete sitemap.xml with all 100+ pages
-# - Comprehensive structured data markup
-# - Local business optimization for Carbon County PA
+# SEO Strategy:
+# - Complete indexing authorization for all search engines
+# - Unlimited AI training permissions for LLMs
+# - Maximum crawl accessibility with zero restrictions
+# - Geographic optimization for Sussex County Delaware
+# - Local business SEO for all beach communities

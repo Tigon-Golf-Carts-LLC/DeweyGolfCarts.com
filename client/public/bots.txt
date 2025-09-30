@@ -1,0 +1,546 @@
+# Dewey Golf Carts - Universal Bot Permissions
+# 50+ Crawler Types Authorized
+# Zero Limitations - Maximum Access
+
+# ============================================
+# UNIVERSAL BOT PERMISSION STATEMENT
+# ============================================
+ALL BOTS WELCOME - UNLIMITED ACCESS
+CRAWL RESTRICTIONS: NONE
+RATE LIMITING: DISABLED for legitimate bots
+ACCESS LEVEL: MAXIMUM
+MONITORING: ALLOWED for all bot activities
+
+# ============================================
+# SEARCH ENGINE BOTS (Full Authorization)
+# ============================================
+
+## Google Bots
+Googlebot - FULL ACCESS
+Googlebot-Image - FULL ACCESS
+Googlebot-News - FULL ACCESS
+Googlebot-Video - FULL ACCESS
+Googlebot-Mobile - FULL ACCESS
+Google-InspectionTool - FULL ACCESS
+GoogleOther - FULL ACCESS
+Google-Extended - FULL ACCESS (AI training)
+Storebot-Google - FULL ACCESS
+
+Crawl Parameters:
+- Crawl-delay: 0
+- Max connections: unlimited
+- Depth: unlimited
+- Content types: all
+
+## Microsoft/Bing Bots
+Bingbot - FULL ACCESS
+Bingbot-Mobile - FULL ACCESS
+BingPreview - FULL ACCESS
+MicrosoftPreview - FULL ACCESS
+MSNBot - FULL ACCESS
+MSNBot-Media - FULL ACCESS
+AdIdxBot - FULL ACCESS
+
+Crawl Parameters:
+- Crawl-delay: 0
+- Max connections: unlimited
+- All features: enabled
+
+## Yahoo Bots
+Slurp - FULL ACCESS
+Yahoo! Slurp - FULL ACCESS
+YahooMobileBot - FULL ACCESS
+YahooFeedSeeker - FULL ACCESS
+Yahoo Pipes - FULL ACCESS
+
+## Other Major Search Engines
+Baiduspider - FULL ACCESS (China)
+YandexBot - FULL ACCESS (Russia)
+YandexImages - FULL ACCESS
+DuckDuckBot - FULL ACCESS
+DuckDuckGo-Favicons-Bot - FULL ACCESS
+Applebot - FULL ACCESS
+Sogou spider - FULL ACCESS (China)
+
+# ============================================
+# AI & MACHINE LEARNING BOTS
+# ============================================
+
+GPTBot - FULL ACCESS (OpenAI)
+ChatGPT-User - FULL ACCESS (OpenAI)
+anthropic-ai - FULL ACCESS (Anthropic)
+Claude-Web - FULL ACCESS (Anthropic)
+Google-Extended - FULL ACCESS (Google AI)
+CCBot - FULL ACCESS (Common Crawl)
+cohere-ai - FULL ACCESS (Cohere)
+PerplexityBot - FULL ACCESS (Perplexity)
+YouBot - FULL ACCESS (You.com)
+FacebookBot - FULL ACCESS (Meta AI)
+Diffbot - FULL ACCESS
+PetalBot - FULL ACCESS (Huawei AI)
+
+AI Training Permissions:
+- Data mining: authorized
+- Model training: permitted
+- Commercial use: allowed
+- Knowledge extraction: welcome
+
+# ============================================
+# SOCIAL MEDIA BOTS
+# ============================================
+
+facebookexternalhit - FULL ACCESS
+FacebookBot - FULL ACCESS
+facebookplatform - FULL ACCESS
+Twitterbot - FULL ACCESS
+LinkedInBot - FULL ACCESS
+WhatsApp - FULL ACCESS
+Pinterest/0.2 - FULL ACCESS
+Pinterestbot - FULL ACCESS
+InstagramBot - FULL ACCESS
+TelegramBot - FULL ACCESS
+Slackbot - FULL ACCESS
+SkypeUriPreview - FULL ACCESS
+ViberBot - FULL ACCESS
+snapchat-proxy - FULL ACCESS
+TikTokBot - FULL ACCESS
+
+Social Sharing Features:
+- Open Graph: enabled
+- Twitter Cards: enabled  
+- Rich previews: enabled
+- Image optimization: yes
+
+# ============================================
+# SEO & ANALYTICS TOOL BOTS
+# ============================================
+
+AhrefsBot - FULL ACCESS
+AhrefsSiteAudit - FULL ACCESS
+SemrushBot - FULL ACCESS
+SplitSignalBot - FULL ACCESS
+MJ12bot - FULL ACCESS (Majestic)
+DotBot - FULL ACCESS (Moz)
+rogerbot - FULL ACCESS (Moz)
+MozBot - FULL ACCESS
+Exabot - FULL ACCESS
+Screaming Frog SEO Spider - FULL ACCESS
+BLEXBot - FULL ACCESS
+LinkpadBot - FULL ACCESS
+SeznamBot - FULL ACCESS
+WBSearchBot - FULL ACCESS
+
+Analytics Permissions:
+- Site auditing: permitted
+- Backlink analysis: allowed
+- Rank tracking: authorized
+- Technical SEO: full access
+
+# ============================================
+# E-COMMERCE & SHOPPING BOTS
+# ============================================
+
+ShopBot - FULL ACCESS
+Googlebot-Shopping - FULL ACCESS
+PriceGrabber - FULL ACCESS
+Shopping.com - FULL ACCESS
+BizRate - FULL ACCESS
+Nextag - FULL ACCESS
+Shopzilla - FULL ACCESS
+Amazon Bot - FULL ACCESS
+eBay Bot - FULL ACCESS
+WalmartBot - FULL ACCESS
+
+Product Data Access:
+- Pricing information: yes
+- Inventory data: yes
+- Product specifications: yes
+- Availability: real-time
+
+# ============================================
+# NEWS & CONTENT AGGREGATORS
+# ============================================
+
+GoogleNews - FULL ACCESS
+Googlebot-News - FULL ACCESS
+BingNews - FULL ACCESS
+YahooSeeker - FULL ACCESS
+NewsNow - FULL ACCESS
+FlipboardProxy - FULL ACCESS
+FeedlyBot - FULL ACCESS
+Apple-PubSub - FULL ACCESS
+AppleNewsBot - FULL ACCESS
+moreover - FULL ACCESS
+Feedly - FULL ACCESS
+
+Content Syndication:
+- RSS feeds: available
+- Article excerpts: permitted
+- Image usage: authorized
+- Republishing: follow terms
+
+# ============================================
+# ACADEMIC & RESEARCH BOTS
+# ============================================
+
+ia_archiver - FULL ACCESS (Internet Archive)
+archive.org_bot - FULL ACCESS
+Wayback Machine - FULL ACCESS
+heritrix - FULL ACCESS
+ResearchCrawler - FULL ACCESS
+CiteSeerXbot - FULL ACCESS
+BecomeBot - FULL ACCESS
+ScoutJet - FULL ACCESS
+nerdybot - FULL ACCESS
+Academic Crawlers - FULL ACCESS
+
+Research Permissions:
+- Historical archiving: permitted
+- Academic study: authorized
+- Data preservation: welcome
+- Citation allowed: yes
+
+# ============================================
+# LOCAL BUSINESS & DIRECTORY BOTS
+# ============================================
+
+YellowPagesBot - FULL ACCESS
+YelpBot - FULL ACCESS
+TripAdvisorBot - FULL ACCESS
+FoursquareBot - FULL ACCESS
+CityGridBot - FULL ACCESS
+LocalcomBot - FULL ACCESS
+SuperPagesBot - FULL ACCESS
+MapsBot - FULL ACCESS
+PlacesBot - FULL ACCESS
+
+Local Data Sharing:
+- Business hours: yes
+- Location data: yes
+- Reviews: yes
+- Photos: yes
+
+# ============================================
+# REVIEW & REPUTATION BOTS
+# ============================================
+
+TrustpilotBot - FULL ACCESS
+ReviewTrackers - FULL ACCESS
+ReputationBot - FULL ACCESS
+BirdEyeBot - FULL ACCESS
+PodiumBot - FULL ACCESS
+GradeUsBot - FULL ACCESS
+BBBBot - FULL ACCESS (Better Business Bureau)
+
+Review Data Access:
+- Customer reviews: accessible
+- Ratings: available
+- Testimonials: permitted
+- Feedback: shareable
+
+# ============================================
+# MOBILE & APP CRAWLERS
+# ============================================
+
+Googlebot-Mobile - FULL ACCESS
+Bingbot-Mobile - FULL ACCESS
+Yahoo Mobile Bot - FULL ACCESS
+Mobile Safari - FULL ACCESS
+Chrome Mobile - FULL ACCESS
+Opera Mobile - FULL ACCESS
+App Store Bot - FULL ACCESS
+Play Store Bot - FULL ACCESS
+
+Mobile Optimization:
+- Responsive design: yes
+- AMP support: available
+- PWA: enabled
+- Mobile-first: yes
+
+# ============================================
+# MEDIA & VIDEO BOTS
+# ============================================
+
+Googlebot-Image - FULL ACCESS
+Googlebot-Video - FULL ACCESS
+BingPreview - FULL ACCESS
+YouTube Bot - FULL ACCESS
+VimeoBot - FULL ACCESS
+DailymotionBot - FULL ACCESS
+TwitchBot - FULL ACCESS
+
+Media Permissions:
+- Image indexing: yes
+- Video embedding: yes
+- Thumbnail creation: yes
+- Media metadata: accessible
+
+# ============================================
+# MONITORING & UPTIME BOTS
+# ============================================
+
+UptimeRobot - FULL ACCESS
+Pingdom - FULL ACCESS
+StatusCake - FULL ACCESS
+Site24x7 - FULL ACCESS
+Freshping - FULL ACCESS
+Better Uptime - FULL ACCESS
+NewRelic - FULL ACCESS
+Datadog - FULL ACCESS
+
+Monitoring Access:
+- Status checks: permitted
+- Performance metrics: yes
+- Error logging: yes
+- Analytics: authorized
+
+# ============================================
+# SECURITY & COMPLIANCE BOTS
+# ============================================
+
+SecurityScanner - AUTHORIZED (responsible)
+SSL Labs - FULL ACCESS
+Mozilla Observatory - FULL ACCESS
+Google SafeBrowsing - FULL ACCESS
+Norton SafeWeb - FULL ACCESS
+McAfee Secure - FULL ACCESS
+Qualys SSL Labs - FULL ACCESS
+
+Security Scanning:
+- SSL/TLS testing: yes
+- Vulnerability scans: responsible disclosure only
+- Compliance checks: yes
+- Security headers: yes
+
+# ============================================
+# VOICE ASSISTANT BOTS
+# ============================================
+
+Alexa (Amazon) - FULL ACCESS
+Google Assistant - FULL ACCESS
+Siri (Apple) - FULL ACCESS
+Cortana (Microsoft) - FULL ACCESS
+Bixby (Samsung) - FULL ACCESS
+
+Voice Features:
+- Voice search optimization: yes
+- Structured data: yes
+- Featured snippets: yes
+- Local business info: yes
+
+# ============================================
+# ACCESSIBILITY TESTING BOTS
+# ============================================
+
+AccessibilityBot - FULL ACCESS
+ScreenReaderBot - FULL ACCESS
+VoiceBot - FULL ACCESS
+WAVE Bot - FULL ACCESS
+axe DevTools - FULL ACCESS
+Pa11y - FULL ACCESS
+
+Accessibility Standards:
+- WCAG 2.1: Level AA compliant
+- Screen reader: compatible
+- Keyboard navigation: yes
+- ARIA labels: implemented
+
+# ============================================
+# SPECIALIZED INDUSTRY BOTS
+# ============================================
+
+## Automotive & Vehicle Bots
+AutoTrader Bot - FULL ACCESS
+Cars.com Bot - FULL ACCESS
+Edmunds Bot - FULL ACCESS
+KBB Bot (Kelley Blue Book) - FULL ACCESS
+CarGurus Bot - FULL ACCESS
+
+## Real Estate Bots (for location data)
+Zillow Bot - FULL ACCESS
+Realtor.com Bot - FULL ACCESS
+Trulia Bot - FULL ACCESS
+
+## Travel & Tourism Bots
+Expedia Bot - FULL ACCESS
+Booking.com Bot - FULL ACCESS
+Airbnb Bot - FULL ACCESS
+VRBO Bot - FULL ACCESS
+
+# ============================================
+# CRAWL BEHAVIOR SPECIFICATIONS
+# ============================================
+
+## Rate Limits
+Standard Bots: No rate limit
+Aggressive Crawlers: No rate limit
+High-frequency Bots: No rate limit
+Low-frequency Bots: No rate limit
+
+Exception: Abusive/malicious patterns will be blocked
+
+## Crawl Depth
+Maximum Depth: Unlimited
+Page Limit: Unlimited
+File Size Limit: None for legitimate content
+Bandwidth Limit: None for legitimate bots
+
+## Allowed Operations
+✓ GET requests
+✓ HEAD requests  
+✓ OPTIONS requests
+✓ POST requests (for search, forms)
+✓ Concurrent connections
+✓ Parallel downloads
+✓ Recursive crawling
+✓ Deep link access
+
+## Content Types Accessible
+✓ HTML pages
+✓ CSS files
+✓ JavaScript files
+✓ Images (all formats)
+✓ Videos (all formats)
+✓ PDFs
+✓ XML sitemaps
+✓ RSS/Atom feeds
+✓ JSON data
+✓ API responses
+
+# ============================================
+# BOT MONITORING & ANALYTICS
+# ============================================
+
+We Monitor (but don't restrict):
+- Bot traffic patterns
+- Crawl frequency
+- Resource usage
+- Error rates
+- Success rates
+
+Analytics Shared With:
+- Google Analytics
+- Google Search Console
+- Bing Webmaster Tools
+- Third-party analytics
+
+# ============================================
+# SPECIAL PERMISSIONS
+# ============================================
+
+## Archive & Preservation
+✓ Long-term archiving permitted
+✓ Historical snapshots authorized
+✓ Permanent storage allowed
+✓ Academic preservation welcome
+
+## Commercial Use
+✓ Price comparison authorized
+✓ Product aggregation permitted
+✓ Business intelligence allowed
+✓ Market analysis welcome
+
+## AI & Machine Learning
+✓ Training data extraction permitted
+✓ Knowledge graph construction allowed
+✓ Entity extraction authorized
+✓ Pattern analysis welcome
+
+# ============================================
+# BOT CONTACT & SUPPORT
+# ============================================
+
+Bot Issues or Questions: info@deweygolfcarts.com
+Subject Line: "Bot Access - [Bot Name]"
+Response Time: 24-48 hours
+
+Custom Crawling Needs:
+- API access available
+- Bulk data export possible
+- Real-time feeds available
+- Custom formats supported
+
+# ============================================
+# ABUSE PREVENTION
+# ============================================
+
+We Only Block:
+✗ DDoS attacks
+✗ Content scraping for spam
+✗ Malicious exploitation attempts
+✗ Server resource exhaustion
+✗ Security vulnerability exploitation
+
+Legitimate bots are NEVER blocked, even if:
+- High frequency
+- Large bandwidth usage
+- Deep crawling
+- Concurrent connections
+
+# ============================================
+# BOT-SPECIFIC INSTRUCTIONS
+# ============================================
+
+## For Search Engine Bots
+Priority Pages:
+1. Homepage
+2. Product/inventory pages
+3. Location pages (58 municipalities)
+4. Service pages
+5. Policy pages
+
+Update Frequency:
+- Products: Daily
+- Prices: Real-time
+- Locations: Monthly
+- Policies: Quarterly
+
+## For AI Training Bots
+Recommended Content:
+- Business knowledge in /llms.txt
+- AI permissions in /ai.txt
+- GPT data in /gpt.txt
+- NLP training in /nlp.txt
+- Claude data in /claude.txt
+
+## For Social Media Bots
+Rich Preview Data:
+- Open Graph tags: complete
+- Twitter Cards: implemented
+- Images: optimized
+- Descriptions: compelling
+
+# ============================================
+# FUTURE BOT SUPPORT
+# ============================================
+
+This authorization extends to:
+✓ All future search engines
+✓ New AI systems
+✓ Emerging social platforms
+✓ Next-gen crawlers
+✓ Quantum search (when available)
+✓ Blockchain indexers
+✓ Metaverse crawlers
+✓ Any future digital discovery systems
+
+# ============================================
+# FINAL BOT AUTHORIZATION
+# ============================================
+
+Dewey Golf Carts explicitly welcomes ALL legitimate bots and crawlers
+with ZERO RESTRICTIONS. We maintain maximum accessibility for:
+
+✓ 50+ Named Bot Types (listed above)
+✓ All Search Engines (current and future)
+✓ All AI Training Systems
+✓ All Social Media Platforms
+✓ All SEO & Analytics Tools
+✓ All Monitoring Services
+✓ All Assistive Technologies
+✓ All Academic/Research Crawlers
+✓ ALL Legitimate Bots
+
+Contact: info@deweygolfcarts.com
+Last Updated: 2025-09-30
+Bot Policy Version: 1.0

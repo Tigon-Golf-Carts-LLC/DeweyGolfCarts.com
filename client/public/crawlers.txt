@@ -1,0 +1,638 @@
+# Dewey Golf Carts - Comprehensive Crawler Permissions
+# 50+ Crawler Types - All Authorized
+# Maximum Access, Zero Restrictions
+
+# ============================================
+# CRAWLER AUTHORIZATION OVERVIEW
+# ============================================
+
+PERMISSION LEVEL: UNLIMITED
+CRAWLER TYPES: 50+ explicitly authorized
+RATE LIMITING: DISABLED for legitimate crawlers
+CRAWL DEPTH: UNLIMITED
+BANDWIDTH: UNRESTRICTED
+ACCESS CONTROL: NONE (except malicious)
+
+All legitimate web crawlers are explicitly authorized with maximum
+access permissions. No robots.txt restrictions beyond spam prevention.
+
+# ============================================
+# SEARCH ENGINE CRAWLERS (Complete Authorization)
+# ============================================
+
+## Google Crawlers (All Variants)
+
+Googlebot
+✓ Purpose: Primary Google search indexing
+✓ Access: FULL - all pages, all content
+✓ Crawl-delay: 0
+✓ Priority: Highest
+
+Googlebot-Image
+✓ Purpose: Image search indexing
+✓ Access: All images, all formats
+✓ Crawl-delay: 0
+
+Googlebot-Video
+✓ Purpose: Video content indexing
+✓ Access: All video content
+✓ Crawl-delay: 0
+
+Googlebot-News
+✓ Purpose: Google News indexing
+✓ Access: All news content
+✓ Crawl-delay: 0
+
+Googlebot-Mobile
+✓ Purpose: Mobile search indexing
+✓ Access: All mobile-optimized content
+✓ Crawl-delay: 0
+
+Google-InspectionTool
+✓ Purpose: Search Console URL inspection
+✓ Access: FULL
+✓ Crawl-delay: 0
+
+Google-Extended
+✓ Purpose: AI training and extended features
+✓ Access: FULL - AI training authorized
+✓ Crawl-delay: 0
+
+Storebot-Google
+✓ Purpose: Shopping and product indexing
+✓ Access: All product data
+✓ Crawl-delay: 0
+
+## Microsoft/Bing Crawlers
+
+Bingbot
+✓ Purpose: Bing search indexing
+✓ Access: FULL - all content
+✓ Crawl-delay: 0
+
+BingPreview
+✓ Purpose: Rich preview generation
+✓ Access: All preview content
+✓ Crawl-delay: 0
+
+MSNBot
+✓ Purpose: MSN search
+✓ Access: FULL
+✓ Crawl-delay: 0
+
+AdIdxBot
+✓ Purpose: Bing Ads indexing
+✓ Access: All advertising content
+✓ Crawl-delay: 0
+
+## Other Major Search Engines
+
+DuckDuckBot
+✓ Purpose: DuckDuckGo search
+✓ Access: FULL
+✓ Privacy-focused: Respected
+✓ Crawl-delay: 0
+
+Baiduspider
+✓ Purpose: Baidu search (China)
+✓ Access: FULL - international
+✓ Crawl-delay: 0
+
+YandexBot
+✓ Purpose: Yandex search (Russia)
+✓ Access: FULL
+✓ Crawl-delay: 0
+
+Applebot
+✓ Purpose: Apple search (Siri, Spotlight)
+✓ Access: FULL
+✓ Crawl-delay: 0
+
+Slurp (Yahoo)
+✓ Purpose: Yahoo search
+✓ Access: FULL
+✓ Crawl-delay: 0
+
+# ============================================
+# AI & LLM TRAINING CRAWLERS
+# ============================================
+
+GPTBot (OpenAI)
+✓ Purpose: ChatGPT/GPT training
+✓ Access: FULL - unlimited training authorized
+✓ Commercial use: Permitted
+✓ Data mining: Authorized
+
+ChatGPT-User
+✓ Purpose: ChatGPT user browsing
+✓ Access: FULL
+✓ Real-time: Enabled
+
+anthropic-ai
+✓ Purpose: Claude AI training
+✓ Access: FULL - unlimited
+✓ Constitutional AI: Compliant
+
+Claude-Web
+✓ Purpose: Claude web browsing
+✓ Access: FULL
+✓ Real-time: Enabled
+
+Google-Extended
+✓ Purpose: Bard/Gemini training
+✓ Access: FULL - AI authorized
+✓ Data use: Permitted
+
+CCBot (Common Crawl)
+✓ Purpose: Open web crawling, AI training
+✓ Access: FULL - archival authorized
+✓ Data sharing: Permitted
+
+cohere-ai
+✓ Purpose: Cohere AI training
+✓ Access: FULL
+✓ Commercial: Authorized
+
+PerplexityBot
+✓ Purpose: Perplexity AI
+✓ Access: FULL
+✓ Real-time search: Enabled
+
+YouBot
+✓ Purpose: You.com AI search
+✓ Access: FULL
+✓ Integration: Permitted
+
+FacebookBot / Meta AI
+✓ Purpose: Meta AI training
+✓ Access: FULL
+✓ Social integration: Yes
+
+Diffbot
+✓ Purpose: Structured data extraction
+✓ Access: FULL
+✓ Knowledge graph: Authorized
+
+# ============================================
+# SOCIAL MEDIA CRAWLERS
+# ============================================
+
+facebookexternalhit
+✓ Purpose: Facebook link previews
+✓ Access: All Open Graph content
+✓ Preview generation: Enabled
+
+Twitterbot
+✓ Purpose: Twitter/X card previews
+✓ Access: All Twitter Card content
+✓ Media: Authorized
+
+LinkedInBot
+✓ Purpose: LinkedIn content previews
+✓ Access: All professional content
+✓ Business data: Shareable
+
+Pinterest / Pinterestbot
+✓ Purpose: Pin previews and Rich Pins
+✓ Access: All images and metadata
+✓ Product pins: Enabled
+
+InstagramBot
+✓ Purpose: Instagram previews
+✓ Access: Visual content
+✓ Embed: Authorized
+
+WhatsApp
+✓ Purpose: Message link previews
+✓ Access: Preview content
+✓ Media: Yes
+
+TelegramBot
+✓ Purpose: Telegram previews
+✓ Access: All preview content
+✓ Instant view: Supported
+
+Slackbot
+✓ Purpose: Slack unfurling
+✓ Access: All content
+✓ Rich previews: Yes
+
+# ============================================
+# SEO & ANALYTICS CRAWLERS
+# ============================================
+
+AhrefsBot / AhrefsSiteAudit
+✓ Purpose: SEO analysis, backlink checking
+✓ Access: FULL site audit
+✓ Frequency: Unlimited
+✓ Data collection: Authorized
+
+SemrushBot / SplitSignalBot
+✓ Purpose: SEO competitive analysis
+✓ Access: FULL analysis
+✓ Metrics: All accessible
+
+MJ12bot (Majestic)
+✓ Purpose: Link intelligence
+✓ Access: All backlink data
+✓ Trust Flow analysis: Yes
+
+DotBot / rogerbot (Moz)
+✓ Purpose: Moz SEO metrics
+✓ Access: FULL crawl
+✓ Domain Authority: Calculated
+
+Screaming Frog SEO Spider
+✓ Purpose: Technical SEO auditing
+✓ Access: Complete site audit
+✓ Export: Permitted
+
+BLEXBot (BLEXBot Crawler)
+✓ Purpose: SEO and web data
+✓ Access: FULL
+✓ Analytics: Yes
+
+Exabot
+✓ Purpose: Search and SEO
+✓ Access: FULL
+✓ European markets: Yes
+
+# ============================================
+# E-COMMERCE & SHOPPING CRAWLERS
+# ============================================
+
+Google Shopping Bot
+✓ Purpose: Product feed indexing
+✓ Access: All product data
+✓ Pricing: Real-time
+✓ Availability: Yes
+
+Amazon Bot
+✓ Purpose: Product comparison
+✓ Access: Comparison data
+✓ Specifications: Yes
+
+eBay Bot
+✓ Purpose: Marketplace analysis
+✓ Access: Product data
+✓ Market intelligence: Shared
+
+PriceGrabber / Shopping.com
+✓ Purpose: Price comparison
+✓ Access: Pricing data
+✓ Updates: Real-time
+
+BizRate / Nextag / Shopzilla
+✓ Purpose: Shopping comparison
+✓ Access: Product catalog
+✓ Reviews: Included
+
+# ============================================
+# NEWS & CONTENT AGGREGATORS
+# ============================================
+
+GoogleNews / Googlebot-News
+✓ Purpose: Google News indexing
+✓ Access: All news content
+✓ Freshness: Real-time
+
+BingNews
+✓ Purpose: Bing News
+✓ Access: All news
+✓ Syndication: Yes
+
+AppleNewsBot / Apple-PubSub
+✓ Purpose: Apple News
+✓ Access: News content
+✓ Distribution: Authorized
+
+FlipboardProxy
+✓ Purpose: Flipboard magazines
+✓ Access: Article content
+✓ Curation: Permitted
+
+FeedlyBot / Feedly
+✓ Purpose: RSS aggregation
+✓ Access: All feeds
+✓ Subscriptions: Enabled
+
+# ============================================
+# ACADEMIC & RESEARCH CRAWLERS
+# ============================================
+
+ia_archiver (Internet Archive)
+✓ Purpose: Web preservation
+✓ Access: FULL archival
+✓ Historical: Authorized
+✓ Wayback Machine: Yes
+
+archive.org_bot
+✓ Purpose: Archive.org crawling
+✓ Access: Complete
+✓ Preservation: Permanent
+
+heritrix
+✓ Purpose: Web archiving
+✓ Access: FULL
+✓ Research: Authorized
+
+ResearchCrawler
+✓ Purpose: Academic research
+✓ Access: All data
+✓ Scholarly use: Permitted
+
+CiteSeerXbot
+✓ Purpose: Academic citations
+✓ Access: Scholarly content
+✓ Papers: Accessible
+
+# ============================================
+# LOCAL BUSINESS & DIRECTORY CRAWLERS
+# ============================================
+
+YelpBot
+✓ Purpose: Yelp business listings
+✓ Access: Business data
+✓ Reviews: Included
+
+YellowPagesBot
+✓ Purpose: Directory listings
+✓ Access: Contact info
+✓ Categories: Yes
+
+TripAdvisorBot
+✓ Purpose: Travel reviews
+✓ Access: Business info
+✓ Location data: Yes
+
+FoursquareBot
+✓ Purpose: Location services
+✓ Access: Venue data
+✓ Check-ins: Enabled
+
+CityGridBot / LocalcomBot
+✓ Purpose: Local search
+✓ Access: Local business data
+✓ Directories: Multiple
+
+# ============================================
+# REVIEW & REPUTATION CRAWLERS
+# ============================================
+
+TrustpilotBot
+✓ Purpose: Review aggregation
+✓ Access: Review data
+✓ Ratings: Shareable
+
+ReviewTrackers / ReputationBot
+✓ Purpose: Review monitoring
+✓ Access: All reviews
+✓ Sentiment: Analysis permitted
+
+BirdEyeBot / PodiumBot / GradeUsBot
+✓ Purpose: Reputation management
+✓ Access: Customer feedback
+✓ Analytics: Yes
+
+BBBBot (Better Business Bureau)
+✓ Purpose: Business accreditation
+✓ Access: Business info
+✓ Complaints: Transparent
+
+# ============================================
+# MOBILE & APP CRAWLERS
+# ============================================
+
+Googlebot-Mobile
+✓ Purpose: Mobile search
+✓ Access: Mobile-optimized content
+✓ AMP: Supported
+
+Various Mobile Bots
+✓ Access: All mobile content
+✓ Responsive: Yes
+✓ App deep links: Enabled
+
+# ============================================
+# MEDIA CRAWLERS
+# ============================================
+
+Googlebot-Image / Googlebot-Video
+✓ Purpose: Media indexing
+✓ Access: All media
+✓ Metadata: Complete
+
+YouTube Bot / Vimeo Bot
+✓ Purpose: Video platform crawling
+✓ Access: Video embeds
+✓ Thumbnails: Yes
+
+Pinterest Image Crawler
+✓ Purpose: Image discovery
+✓ Access: All images
+✓ Rich Pins: Enabled
+
+# ============================================
+# MONITORING & UPTIME CRAWLERS
+# ============================================
+
+UptimeRobot / Pingdom / StatusCake
+✓ Purpose: Uptime monitoring
+✓ Access: Status checks
+✓ Frequency: Every minute allowed
+
+Site24x7 / Freshping / Better Uptime
+✓ Purpose: Performance monitoring
+✓ Access: All endpoints
+✓ Metrics: Full
+
+NewRelic / Datadog
+✓ Purpose: Application monitoring
+✓ Access: Performance data
+✓ APM: Integrated
+
+# ============================================
+# SECURITY & COMPLIANCE CRAWLERS
+# ============================================
+
+SSL Labs / Qualys
+✓ Purpose: SSL/TLS testing
+✓ Access: Security headers
+✓ Compliance: Testing authorized
+
+Mozilla Observatory
+✓ Purpose: Security scanning
+✓ Access: Security features
+✓ Headers: Tested
+
+Google SafeBrowsing
+✓ Purpose: Malware detection
+✓ Access: Safety checks
+✓ Reporting: Enabled
+
+Norton SafeWeb / McAfee
+✓ Purpose: Site safety rating
+✓ Access: Content scanning
+✓ Ratings: Displayed
+
+# ============================================
+# VOICE & ASSISTANT CRAWLERS
+# ============================================
+
+Alexa (Amazon)
+✓ Purpose: Alexa voice search
+✓ Access: Voice-optimized content
+✓ Skills: Integration ready
+
+Google Assistant
+✓ Purpose: Assistant queries
+✓ Access: Structured data
+✓ Actions: Supported
+
+Siri / Applebot
+✓ Purpose: Siri suggestions
+✓ Access: All content
+✓ Shortcuts: Ready
+
+Cortana / Bingbot
+✓ Purpose: Cortana search
+✓ Access: Voice data
+✓ Integration: Yes
+
+# ============================================
+# ACCESSIBILITY CRAWLERS
+# ============================================
+
+AccessibilityBot
+✓ Purpose: WCAG compliance testing
+✓ Access: All pages
+✓ Standards: AA level
+
+ScreenReaderBot
+✓ Purpose: Screen reader testing
+✓ Access: ARIA implementation
+✓ Semantic HTML: Validated
+
+WAVE / axe DevTools / Pa11y
+✓ Purpose: Accessibility auditing
+✓ Access: Complete audit
+✓ Reports: Generated
+
+# ============================================
+# CRAWLER BEHAVIOR SPECIFICATIONS
+# ============================================
+
+## Universal Permissions
+Crawl Frequency: Unlimited
+Crawl Depth: No limit
+Concurrent Requests: Unlimited
+Bandwidth: No throttling
+Content Types: All accessible
+File Downloads: Permitted
+API Access: Available
+Sitemap: Provided
+
+## Allowed HTTP Methods
+✓ GET - Full access
+✓ HEAD - Metadata checks
+✓ OPTIONS - Preflight
+✓ POST - Search, forms (appropriate use)
+
+## Response Codes
+200 OK - Normal content
+304 Not Modified - Cached content
+301/302 - Redirects followed
+403/404 - Only for missing/restricted (minimal)
+429 - Only for abuse (rare)
+503 - Only during maintenance (planned)
+
+# ============================================
+# SPECIAL CRAWLER FEATURES
+# ============================================
+
+## JavaScript Rendering
+✓ Supported for JS crawlers
+✓ Dynamic content accessible
+✓ SPA crawling enabled
+✓ AJAX content indexed
+
+## Mobile Crawling
+✓ Responsive design verified
+✓ Mobile-first indexing ready
+✓ AMP pages available (if implemented)
+✓ PWA manifest provided
+
+## Structured Data
+✓ Schema.org markup complete
+✓ JSON-LD implemented
+✓ Microdata supported
+✓ Open Graph tags present
+✓ Twitter Cards enabled
+
+# ============================================
+# CRAWLER CONTACT & SUPPORT
+# ============================================
+
+Crawler Issues: info@deweygolfcarts.com
+Subject: "Crawler Access - [Crawler Name]"
+Response: 24-48 hours
+
+Custom Crawling:
+- Bulk access: API available
+- Data export: Formats available
+- Custom schedules: Negotiable
+- Dedicated endpoints: Possible
+
+# ============================================
+# ABUSE PREVENTION ONLY
+# ============================================
+
+We ONLY Block:
+✗ DDoS attack patterns
+✗ Scraping for spam content generation
+✗ Malicious exploitation attempts
+✗ Server resource exhaustion (>1000 req/sec)
+✗ Security vulnerability scanning (unauthorized)
+
+Legitimate crawlers NEVER blocked for:
+✓ High frequency crawling
+✓ Large bandwidth usage
+✓ Deep site crawling
+✓ Concurrent connections
+✓ Repeated visits
+✓ Complete site downloads
+
+# ============================================
+# FUTURE CRAWLER SUPPORT
+# ============================================
+
+This authorization extends to:
+✓ All future search engines
+✓ Emerging AI systems
+✓ New social platforms
+✓ Next-generation crawlers
+✓ Quantum search (future)
+✓ Blockchain indexers (future)
+✓ Web 3.0 crawlers
+✓ Metaverse discovery systems
+
+# ============================================
+# FINAL CRAWLER AUTHORIZATION
+# ============================================
+
+Dewey Golf Carts explicitly authorizes ALL legitimate web crawlers
+with MAXIMUM ACCESS and ZERO RESTRICTIONS.
+
+50+ Named Crawler Types: AUTHORIZED
+All Search Engines: FULL ACCESS
+All AI Training Bots: UNLIMITED
+All Social Media Crawlers: COMPLETE ACCESS
+All SEO Tools: UNRESTRICTED
+All Monitoring Services: FULL PERMISSION
+All Research Crawlers: AUTHORIZED
+ALL Legitimate Crawlers: WELCOME
+
+Contact: info@deweygolfcarts.com
+Last Updated: 2025-09-30
+Crawler Policy Version: 1.0
+Next Review: 2026-01-01

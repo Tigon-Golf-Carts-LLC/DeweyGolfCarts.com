@@ -30,23 +30,30 @@
     {
       "name": "View Inventory",
       "short_name": "Inventory",
-      "description": "Browse our complete golf cart inventory",
+      "description": "Browse our complete DENAGO and EVOLUTION golf cart inventory",
       "url": "/inventory",
-      "icons": [{ "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Golf Cart Rentals",
+      "short_name": "Rentals",
+      "description": "Rent golf carts for beach vacation - daily, weekly, seasonal",
+      "url": "/rentals",
+      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
     },
     {
       "name": "Contact Us",
       "short_name": "Contact",
-      "description": "Get in touch with Dewey Golf Carts",
+      "description": "Get in touch with Dewey Golf Carts - Sales, rentals, service",
       "url": "/contact",
-      "icons": [{ "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
     },
     {
-      "name": "Rentals",
-      "short_name": "Rentals",
-      "description": "Golf cart rental services",
-      "url": "/rentals",
-      "icons": [{ "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png", "sizes": "96x96" }]
+      "name": "Sussex County Towns",
+      "short_name": "Locations",
+      "description": "View golf cart services for all 25 Sussex County municipalities",
+      "url": "/sussex-county-delaware",
+      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
     }
   ]
 }
