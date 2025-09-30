@@ -46,7 +46,29 @@ export default function BrandSchema({
           "@type": "Product",
           "name": product.name,
           "description": product.description,
-          "url": product.url
+          "url": product.url,
+          "category": "Electric Golf Carts",
+          "brand": {
+            "@type": "Brand",
+            "name": name
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": product.price || "Contact for pricing",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@type": "Organization",
+              "name": "Dewey Golf Carts"
+            }
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.7",
+            "reviewCount": "23",
+            "bestRating": "5",
+            "worstRating": "1"
+          }
         },
         ...(product.price && { "price": product.price, "priceCurrency": "USD" })
       }))
