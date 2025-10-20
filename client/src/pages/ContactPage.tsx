@@ -74,7 +74,7 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Dewey Golf Carts - Main Location",
+      label: "Dewey Beach Golf Carts - Main Location",
       value: "2204 Coastal Hwy, Dewey Beach, DE 19971",
       phone: "1-844-844-6638",
     },
@@ -114,7 +114,7 @@ export default function ContactPage() {
         autoGenerate={true}
         pageType="contact"
         pageName="contact"
-        h1Text="Contact Dewey Golf Carts"
+        h1Text="Contact Dewey Beach Golf Carts"
         canonicalUrl="https://deweygolfcarts.com/contact"
         ogType="website"
       />
@@ -124,7 +124,7 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Dewey Golf Carts
+              Contact Dewey Beach Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Get in touch with our team for sales, service, and support throughout all Sussex County Delaware. 

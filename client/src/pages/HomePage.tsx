@@ -28,21 +28,21 @@ export default function HomePage() {
         autoGenerate={true}
         pageType="home"
         pageName="home"
-        h1Text="Dewey Golf Carts - Sussex County Delaware Premier Dealership"
+        h1Text="Dewey Beach Golf Carts - Sussex County Delaware Premier Dealership"
         canonicalUrl="https://deweygolfcarts.com/"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Dewey Golf Carts - Premier Electric Golf Cart Dealership in Sussex County Delaware",
-          description: "Discover premium electric golf carts from Denago and Evolution at Dewey Golf Carts. Expert sales, service, rentals, and financing throughout Sussex County Delaware.",
+          title: "Dewey Beach Golf Carts - Premier Electric Golf Cart Dealership in Sussex County Delaware",
+          description: "Discover premium electric golf carts from Denago and Evolution at Dewey Beach Golf Carts. Expert sales, service, rentals, and financing throughout Sussex County Delaware.",
           url: "https://deweygolfcarts.com/",
           breadcrumbs: [{ name: "Home", url: "https://deweygolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Dewey Golf Carts helped me find the perfect cart for my needs in Rehoboth Beach.",
+              reviewBody: "Excellent service and quality golf carts. The team at Dewey Beach Golf Carts helped me find the perfect cart for my needs in Rehoboth Beach.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
@@ -70,7 +70,7 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Dewey Golf Carts - Sussex County Delaware Premier Dealership
+                Dewey Beach Golf Carts - Sussex County Delaware Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
                 Serving Sussex County Delaware with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions throughout the beach communities. 
@@ -104,7 +104,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Dewey Golf Carts?
+            Why Choose Dewey Beach Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
@@ -159,7 +159,7 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Dewey Golf Carts - Top Golf Cart and LSV Brands
+            Dewey Beach Golf Carts - Top Golf Cart and LSV Brands
           </h2>
           <p className="text-xl text-gray-600 mb-12">
             We carry the most trusted names in Golf Carts and Low Speed Vehicles
@@ -333,13 +333,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About Dewey Golf Carts Section */}
+      {/* About Dewey Beach Golf Carts Section */}
       <section className="py-12 md:py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div className="order-2 lg:order-1">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-4 md:mb-6 text-gray-900">
-                About Dewey Golf Carts
+                About Dewey Beach Golf Carts
               </h2>
               <p className="text-base md:text-lg text-gray-600 mb-6 md:mb-8">
                 With over 15 years of experience in the golf cart industry, we've built our reputation on providing exceptional service and quality products to customers throughout Sussex County and surrounding Delaware areas.

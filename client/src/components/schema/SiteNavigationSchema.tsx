@@ -12,12 +12,12 @@ interface SiteNavigationSchemaProps {
 
 export default function SiteNavigationSchema({ 
   navigationItems = [
-    { name: "Home", url: "https://deweygolfcarts.com/", description: "Dewey Golf Carts homepage" },
+    { name: "Home", url: "https://deweygolfcarts.com/", description: "Dewey Beach Golf Carts homepage" },
     { name: "Inventory", url: "https://deweygolfcarts.com/inventory", description: "Browse our golf cart inventory" },
     { name: "Rentals", url: "https://deweygolfcarts.com/rentals", description: "Golf cart rental services" },
     { name: "Services", url: "https://deweygolfcarts.com/services", description: "Golf cart maintenance and repair services" },
     { name: "Showroom", url: "https://deweygolfcarts.com/showroom", description: "Visit our showroom locations" },
-    { name: "About", url: "https://deweygolfcarts.com/about", description: "About Dewey Golf Carts" },
+    { name: "About", url: "https://deweygolfcarts.com/about", description: "About Dewey Beach Golf Carts" },
     { name: "Contact", url: "https://deweygolfcarts.com/contact", description: "Contact information and locations" }
   ]
 }: SiteNavigationSchemaProps) {
@@ -28,7 +28,7 @@ export default function SiteNavigationSchema({
       "name": "Main Navigation",
       "about": {
         "@type": "WebSite",
-        "name": "Dewey Golf Carts",
+        "name": "Dewey Beach Golf Carts",
         "url": "https://deweygolfcarts.com"
       },
       "hasPart": navigationItems.map((item, index) => ({

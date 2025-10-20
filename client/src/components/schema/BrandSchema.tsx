@@ -59,7 +59,7 @@ export default function BrandSchema({
             "availability": "https://schema.org/InStock",
             "seller": {
               "@type": "Organization",
-              "name": "Dewey Golf Carts"
+              "name": "Dewey Beach Golf Carts"
             }
           },
           "aggregateRating": {

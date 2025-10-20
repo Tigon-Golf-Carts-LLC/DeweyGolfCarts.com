@@ -1,7 +1,7 @@
-# Dewey Golf Carts - Website Project
+# Dewey Beach Golf Carts - Website Project
 
 ## Overview
-This project is for Dewey Golf Carts (https://deweygolfcarts.com), Sussex County Delaware's premier golf cart dealership based in Dewey Beach. The platform provides a comprehensive online presence for DENAGO and EVOLUTION electric golf cart sales, rentals, and services throughout all 25 Sussex County municipalities. Key capabilities include complete inventory management, a rental system with location-based services for all Sussex County municipalities, customer inquiry handling, and detailed business information. The business vision is to serve as the central hub for golf cart sales and rentals throughout Sussex County Delaware, from Dewey Beach and Rehoboth Beach to Georgetown and Seaford.
+This project is for Dewey Beach Golf Carts (https://deweygolfcarts.com), Sussex County Delaware's premier golf cart dealership based in Dewey Beach. The platform provides a comprehensive online presence for DENAGO and EVOLUTION electric golf cart sales, rentals, and services throughout all 25 Sussex County municipalities. Key capabilities include complete inventory management, a rental system with location-based services for all Sussex County municipalities, customer inquiry handling, and detailed business information. The business vision is to serve as the central hub for golf cart sales and rentals throughout Sussex County Delaware, from Dewey Beach and Rehoboth Beach to Georgetown and Seaford.
 
 ## User Preferences
 I want iterative development. Ask before making major changes.
@@ -37,8 +37,10 @@ I want iterative development. Ask before making major changes.
 
 ## Recent Updates and Achievements
 
-### ✅ Complete Branding Transformation to Dewey Golf Carts (January 2025)
-- **New Brand Identity**: Dewey Golf Carts professional logos, favicons, and showroom imagery
+### ✅ Complete Branding Transformation to Dewey Beach Golf Carts (October 2025)
+- **New Brand Identity**: Dewey Beach Golf Carts professional logos, favicons, and showroom imagery
+- **Physical Address**: Updated to 2204 Coastal Hwy, Dewey Beach, DE 19971
+- **Dewey Beach Emphasis**: Complete rebranding to emphasize Dewey Beach throughout all headers, text, and marketing materials
 - **Domain Migration**: Complete transition to deweygolfcarts.com
 - **Analytics Integration**: Google Tag Manager (GTM-T2N8WP43) and Google Analytics (G-QBQMD47G6K)
 - **Professional Photography**: 12 new Sussex County showroom background images implemented

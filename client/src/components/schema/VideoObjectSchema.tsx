@@ -21,7 +21,7 @@ export default function VideoObjectSchema({
   contentUrl, 
   embedUrl, 
   publisher = {
-    name: "Dewey Golf Carts",
+    name: "Dewey Beach Golf Carts",
     logo: "/logo.png"
   }
 }: VideoObjectSchemaProps) {

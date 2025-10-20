@@ -91,7 +91,7 @@ export default function VehicleSchema({
       "availability": `https://schema.org/${offers?.availability || availability}`,
       "seller": offers?.seller || {
         "@type": "Organization",
-        "name": "Dewey Golf Carts",
+        "name": "Dewey Beach Golf Carts",
         "url": "https://deweygolfcarts.com"
       }
     }

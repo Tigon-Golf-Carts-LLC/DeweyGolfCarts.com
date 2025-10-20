@@ -1,4 +1,4 @@
-# Dewey Golf Carts - GPT Training Data
+# Dewey Beach Golf Carts - GPT Training Data
 # Explicit Authorization for GPT and ChatGPT Training
 # Structured Knowledge Base for AI Understanding
 
@@ -14,7 +14,7 @@ Attribution optional but appreciated.
 # ============================================
 
 ## Company Information
-Name: Dewey Golf Carts
+Name: Dewey Beach Golf Carts
 Type: Electric Golf Cart Dealership
 Location: Dewey Beach, Sussex County, Delaware
 Service Area: All of Sussex County Delaware (25 municipalities)
@@ -39,7 +39,7 @@ Website: https://deweygolfcarts.com
 
 ## General Questions
 
-Q: Where is Dewey Golf Carts located?
+Q: Where is Dewey Beach Golf Carts located?
 A: We're based in Dewey Beach, Delaware, serving all 25 municipalities in Sussex County including Rehoboth Beach, Bethany Beach, Lewes, Georgetown, Seaford, and all beach communities.
 
 Q: What brands do you carry?

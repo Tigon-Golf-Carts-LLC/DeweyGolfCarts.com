@@ -40,7 +40,7 @@ export default function SussexCountyPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Carts for Sale and Rent in Sussex County, Delaware | Dewey Golf Carts"
+        title="Golf Carts for Sale and Rent in Sussex County, Delaware | Dewey Beach Golf Carts"
         description="Explore golf carts for sale, rentals, and services in Sussex County, Delaware. Serving Dewey Beach, Rehoboth Beach, Bethany Beach, Lewes, and more towns near you."
         keywords="Sussex County golf carts, Dewey Beach golf carts, Rehoboth Beach golf carts, Delaware golf cart sales, electric golf carts Sussex County"
         canonicalUrl="https://deweygolfcarts.com/sussex-county-delaware"
@@ -89,7 +89,7 @@ export default function SussexCountyPage() {
               </h2>
               <div className="max-w-4xl mx-auto">
                 <p className="text-xl text-gray-600 mb-6">
-                  Based in beautiful Dewey Beach, Dewey Golf Carts is Sussex County's trusted source for 
+                  Based in beautiful Dewey Beach, Dewey Beach Golf Carts is Sussex County's trusted source for 
                   premium electric golf carts. We proudly serve all beach communities and inland towns 
                   throughout Sussex County, Delaware with top-quality DENAGO and EVOLUTION vehicles.
                 </p>

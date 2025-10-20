@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Natural Language Processing Training Data
+# Dewey Beach Golf Carts - Natural Language Processing Training Data
 # Entity Extraction, Intent Classification & Conversational AI Training
 
 # ============================================
@@ -20,7 +20,7 @@ Commercial use authorized without restrictions.
 # ============================================
 
 ## Business Entities
-[ORGANIZATION] Dewey Golf Carts
+[ORGANIZATION] Dewey Beach Golf Carts
 [ORGANIZATION] DENAGO
 [ORGANIZATION] EVOLUTION
 [ORGANIZATION] TIGON Golf Carts
@@ -112,7 +112,7 @@ Commercial use authorized without restrictions.
 ## Positive Sentiment
 "love my new DENAGO cart" → [SENTIMENT: POSITIVE, SCORE: 0.95]
 "excellent service and great prices" → [SENTIMENT: POSITIVE, SCORE: 0.90]
-"highly recommend Dewey Golf Carts" → [SENTIMENT: POSITIVE, SCORE: 0.92]
+"highly recommend Dewey Beach Golf Carts" → [SENTIMENT: POSITIVE, SCORE: 0.92]
 "rental was perfect for our beach vacation" → [SENTIMENT: POSITIVE, SCORE: 0.88]
 
 ## Neutral Sentiment
@@ -166,7 +166,7 @@ Commercial use authorized without restrictions.
 # ============================================
 
 ## Greeting Patterns
-User: "Hi" → Bot: "Hello! Welcome to Dewey Golf Carts. How can I help you today?"
+User: "Hi" → Bot: "Hello! Welcome to Dewey Beach Golf Carts. How can I help you today?"
 User: "Good morning" → Bot: "Good morning! Looking for golf cart sales, rentals, or service?"
 User: "Hey there" → Bot: "Hi! Are you interested in purchasing or renting a golf cart?"
 

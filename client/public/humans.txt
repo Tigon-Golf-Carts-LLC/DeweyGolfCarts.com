@@ -1,9 +1,9 @@
-# Dewey Golf Carts - Website Team & Technology
+# Dewey Beach Golf Carts - Website Team & Technology
 # Meet the people and technology behind deweygolfcarts.com
 
 /* TEAM */
 
-Business Owner: Dewey Golf Carts LLC
+Business Owner: Dewey Beach Golf Carts LLC
 Location: Dewey Beach, Sussex County, Delaware
 Contact: info@deweygolfcarts.com
 Phone: 1-844-844-6638
@@ -57,7 +57,7 @@ Bing Webmaster Tools: Integrated
 
 /* BUSINESS INFORMATION */
 
-Name: Dewey Golf Carts
+Name: Dewey Beach Golf Carts
 Specialties: DENAGO & EVOLUTION Electric Golf Carts
 Services: Sales, Rentals, Service, Parts
 Service Area: Sussex County Delaware (all 25 municipalities)
@@ -251,7 +251,7 @@ Testing: Vitest (when applicable)
 
 /* CREDITS */
 
-Business Strategy: Dewey Golf Carts Team
+Business Strategy: Dewey Beach Golf Carts Team
 Technical Implementation: Modern web standards
 UI/UX Design: Mobile-first responsive approach
 SEO Strategy: Maximum visibility optimization
@@ -300,7 +300,7 @@ Next Review: 2026-01-01
 
 /* END */
 
-For more information about Dewey Golf Carts:
+For more information about Dewey Beach Golf Carts:
 Visit: https://deweygolfcarts.com
 Email: info@deweygolfcarts.com
 Call: 1-844-844-6638

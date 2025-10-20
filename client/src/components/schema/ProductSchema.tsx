@@ -63,16 +63,16 @@ export default function ProductSchema({
         "encodingFormat": "image/jpeg",
         "copyrightHolder": {
           "@type": "Organization",
-          "name": "Dewey Golf Carts"
+          "name": "Dewey Beach Golf Carts"
         },
         "creator": {
           "@type": "Organization",
-          "name": "Dewey Golf Carts"
+          "name": "Dewey Beach Golf Carts"
         },
-        "creditText": "Product photo by Dewey Golf Carts",
+        "creditText": "Product photo by Dewey Beach Golf Carts",
         "license": "https://deweygolfcarts.com/policies/terms-conditions",
         "acquireLicensePage": "https://deweygolfcarts.com/contact",
-        "copyrightNotice": `© ${new Date().getFullYear()} Dewey Golf Carts. All rights reserved.`
+        "copyrightNotice": `© ${new Date().getFullYear()} Dewey Beach Golf Carts. All rights reserved.`
       },
       "category": category,
       "condition": condition,
@@ -92,7 +92,7 @@ export default function ProductSchema({
         ...(priceValidUntil && { "priceValidUntil": priceValidUntil }),
         "seller": {
           "@type": "Organization",
-          "name": "Dewey Golf Carts",
+          "name": "Dewey Beach Golf Carts",
           "telephone": "1-844-844-6638",
           "email": "info@deweygolfcarts.com",
           "address": {

@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Geographic SEO Information
+# Dewey Beach Golf Carts - Geographic SEO Information
 # Complete Location Data for Sussex County Delaware
 # All 25 Municipalities + Extended Coverage
 
@@ -6,7 +6,7 @@
 # PRIMARY BUSINESS LOCATION
 # ============================================
 
-Business Name: Dewey Golf Carts
+Business Name: Dewey Beach Golf Carts
 Address: 2204 Coastal Hwy, Dewey Beach, Delaware 19971
 County: Sussex County
 State: Delaware

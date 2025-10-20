@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Universal Bot Permissions
+# Dewey Beach Golf Carts - Universal Bot Permissions
 # 50+ Crawler Types Authorized
 # Zero Limitations - Maximum Access
 
@@ -528,7 +528,7 @@ This authorization extends to:
 # FINAL BOT AUTHORIZATION
 # ============================================
 
-Dewey Golf Carts explicitly welcomes ALL legitimate bots and crawlers
+Dewey Beach Golf Carts explicitly welcomes ALL legitimate bots and crawlers
 with ZERO RESTRICTIONS. We maintain maximum accessibility for:
 
 ✓ 50+ Named Bot Types (listed above)

@@ -125,7 +125,7 @@ interface AllSchemasProps {
 
 export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps) {
   const {
-    title = "Dewey Golf Carts",
+    title = "Dewey Beach Golf Carts",
     description = "Premier golf cart dealership in Sussex County, Delaware",
     url = "https://deweygolfcarts.com",
     breadcrumbs = [{ name: "Home", url: "https://deweygolfcarts.com/" }],
@@ -166,7 +166,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Auto Dealer Schema for all pages */}
       <AutoDealerSchema
-        name="Dewey Golf Carts"
+        name="Dewey Beach Golf Carts"
         description="Premier electric golf cart dealership serving Sussex County, Delaware with sales, service, rentals, and financing"
         url="https://deweygolfcarts.com"
         address={{
@@ -211,7 +211,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Menu Schema for site navigation */}
       <MenuSchema
-        name="Dewey Golf Carts Navigation"
+        name="Dewey Beach Golf Carts Navigation"
         description="Main website navigation menu"
         hasMenuSection={[
           {
@@ -251,7 +251,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             name={vehicleName}
             brand={vehicleBrand}
             model={vehicleModel}
-            description={`${vehicleBrand} ${vehicleModel} electric golf cart available at Dewey Golf Carts`}
+            description={`${vehicleBrand} ${vehicleModel} electric golf cart available at Dewey Beach Golf Carts`}
             image={vehicleImage}
             price={vehiclePrice}
             features={vehicleFeatures}
@@ -306,7 +306,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           />
           <BrandSchema
             name={vehicleBrand}
-            description={`${vehicleBrand} electric golf carts available at Dewey Golf Carts`}
+            description={`${vehicleBrand} electric golf carts available at Dewey Beach Golf Carts`}
             url={`https://deweygolfcarts.com/${vehicleBrand.toLowerCase()}`}
             manufacturer={vehicleBrand}
             products={[{
@@ -322,7 +322,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {pageType === "inventory" && (
         <>
           <CollectionPageSchema
-            name="Golf Cart Inventory - Dewey Golf Carts"
+            name="Golf Cart Inventory - Dewey Beach Golf Carts"
             description="Browse our complete inventory of electric golf carts from DENAGO and EVOLUTION"
             url={url}
             mainEntity={collectionItems.length > 0 ? collectionItems : [
@@ -388,7 +388,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             areaServed={`${locationName} ${locationType}, Sussex County, DE`}
           />
           <AutoDealerSchema
-            name={`Dewey Golf Carts - ${locationName} Service`}
+            name={`Dewey Beach Golf Carts - ${locationName} Service`}
             description={`Premier golf cart dealership serving ${locationName} ${locationType} and surrounding areas`}
             url={url}
             address={{
@@ -416,7 +416,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             longitude={locationLongitude}
           />
           <RentalCarAgencySchema
-            name={`Dewey Golf Carts - ${locationName} Rentals`}
+            name={`Dewey Beach Golf Carts - ${locationName} Rentals`}
             description={`Professional golf cart rental services in ${locationName} ${locationType}, Sussex County, Delaware`}
             url={url}
             address={{
@@ -529,7 +529,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             ]}
           />
           <RentalCarAgencySchema
-            name="Dewey Golf Carts - Rental Services"
+            name="Dewey Beach Golf Carts - Rental Services"
             description="Professional golf cart rental services throughout Sussex County, Delaware"
             url="https://deweygolfcarts.com/rentals"
             address={{
@@ -606,14 +606,14 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {/* Always include main company image */}
       <ImageObjectSchema
         url="/attached_assets/DEWEY GOLF CARTS_1759158944726.png"
-        name="Dewey Golf Carts Logo"
-        description="Dewey Golf Carts - Sussex County Delaware's premier electric golf cart dealership logo"
+        name="Dewey Beach Golf Carts Logo"
+        description="Dewey Beach Golf Carts - Sussex County Delaware's premier electric golf cart dealership logo"
         width={400}
         height={400}
         encodingFormat="image/png"
-        copyrightHolder="Dewey Golf Carts"
-        creator="Dewey Golf Carts"
-        creditText="Dewey Golf Carts Official Logo"
+        copyrightHolder="Dewey Beach Golf Carts"
+        creator="Dewey Beach Golf Carts"
+        creditText="Dewey Beach Golf Carts Official Logo"
         license="https://deweygolfcarts.com/policies/terms-conditions"
         acquireLicensePage="https://deweygolfcarts.com/contact"
       />
@@ -634,7 +634,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               endDate={event.endDate}
               location={event.location}
               organizer={{
-                name: "Dewey Golf Carts",
+                name: "Dewey Beach Golf Carts",
                 url: "https://deweygolfcarts.com"
               }}
             />
@@ -645,7 +645,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {pageType === "brand" && brandName && (
         <BrandSchema
           name={brandName}
-          description={brandDescription || `${brandName} electric golf carts available at Dewey Golf Carts`}
+          description={brandDescription || `${brandName} electric golf carts available at Dewey Beach Golf Carts`}
           url={url}
           logo={brandLogo}
           manufacturer={brandName}
@@ -656,7 +656,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {pageType === "home" && (
         <>
           <HowToSchema
-            name="How to Buy a Golf Cart from Dewey Golf Carts"
+            name="How to Buy a Golf Cart from Dewey Beach Golf Carts"
             description="Step-by-step guide to purchasing your perfect electric golf cart"
             steps={[
               {
@@ -683,14 +683,14 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           />
           {/* VideoObjectSchema temporarily disabled due to props issue */}
           {/* <VideoObjectSchema
-            name="Dewey Golf Carts - Electric Vehicle Showcase"
+            name="Dewey Beach Golf Carts - Electric Vehicle Showcase"
             description="Watch our showcase of premium electric golf carts from DENAGO and EVOLUTION brands"
             thumbnailUrl="/attached_assets/image_1753728346042.png"
             embedUrl={`${url}#video-showcase`}
             duration="PT3M45S"
             uploadDate="2024-12-01"
             publisher={{
-              name: "Dewey Golf Carts",
+              name: "Dewey Beach Golf Carts",
               logo: "/logo.png"
             }}
           /> */}

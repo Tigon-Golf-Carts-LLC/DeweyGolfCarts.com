@@ -34,7 +34,7 @@ export default function OfferSchema({
   validFrom,
   validThrough,
   seller = {
-    name: "Dewey Golf Carts",
+    name: "Dewey Beach Golf Carts",
     telephone: "1-844-844-6638",
     email: "info@deweygolfcarts.com"
   },

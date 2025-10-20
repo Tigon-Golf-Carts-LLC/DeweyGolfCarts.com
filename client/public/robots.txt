@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Comprehensive Robots.txt
+# Dewey Beach Golf Carts - Comprehensive Robots.txt
 # Sussex County Delaware's Premier Golf Cart Dealership
 # MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
 # Complete crawling authorization for all legitimate bots and AI systems
@@ -261,7 +261,7 @@ Sitemap: https://deweygolfcarts.com/sitemap.xml
 # ============================================
 # BUSINESS INFORMATION
 # ============================================
-# Business: Dewey Golf Carts
+# Business: Dewey Beach Golf Carts
 # Location: Dewey Beach, Sussex County, Delaware
 # Services: Electric Golf Cart Sales, Rentals, Service & Parts
 # Brands: DENAGO, EVOLUTION

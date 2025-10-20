@@ -24,7 +24,7 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Dewey Golf Carts",
+  name = "Dewey Beach Golf Carts",
   description = "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
     streetAddress: "2204 Coastal Hwy",

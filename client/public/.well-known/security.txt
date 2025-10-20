@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Security Policy
+# Dewey Beach Golf Carts - Security Policy
 # Responsible Vulnerability Disclosure
 
 # ============================================
@@ -361,7 +361,7 @@ Check the "Last Updated" date for the most current version.
 # THANK YOU
 # ============================================
 
-Thank you for helping keep Dewey Golf Carts and our customers safe.
+Thank you for helping keep Dewey Beach Golf Carts and our customers safe.
 Your responsible security research is valued and appreciated.
 
 Report vulnerabilities: info@deweygolfcarts.com (Subject: SECURITY)

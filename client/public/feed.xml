@@ -4,7 +4,7 @@
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Dewey Golf Carts - Sussex County Delaware</title>
+    <title>Dewey Beach Golf Carts - Sussex County Delaware</title>
     <link>https://deweygolfcarts.com</link>
     <atom:link href="https://deweygolfcarts.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Sussex County Delaware's premier electric golf cart dealership. DENAGO and EVOLUTION sales, rentals, and service for all 25 beach communities.</description>
@@ -12,8 +12,8 @@
     <lastBuildDate>Mon, 30 Sep 2025 00:00:00 GMT</lastBuildDate>
     <pubDate>Mon, 30 Sep 2025 00:00:00 GMT</pubDate>
     <ttl>1440</ttl>
-    <managingEditor>info@deweygolfcarts.com (Dewey Golf Carts)</managingEditor>
-    <webMaster>info@deweygolfcarts.com (Dewey Golf Carts)</webMaster>
+    <managingEditor>info@deweygolfcarts.com (Dewey Beach Golf Carts)</managingEditor>
+    <webMaster>info@deweygolfcarts.com (Dewey Beach Golf Carts)</webMaster>
     <category>Golf Carts</category>
     <category>Electric Vehicles</category>
     <category>Beach Transportation</category>
@@ -21,20 +21,20 @@
     
     <image>
       <url>https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png</url>
-      <title>Dewey Golf Carts</title>
+      <title>Dewey Beach Golf Carts</title>
       <link>https://deweygolfcarts.com</link>
       <width>144</width>
       <height>144</height>
     </image>
     
     <item>
-      <title>Dewey Golf Carts - Now Serving All 25 Sussex County Municipalities</title>
+      <title>Dewey Beach Golf Carts - Now Serving All 25 Sussex County Municipalities</title>
       <link>https://deweygolfcarts.com/sussex-county-delaware</link>
       <guid isPermaLink="true">https://deweygolfcarts.com/sussex-county-delaware</guid>
       <pubDate>Mon, 30 Sep 2025 00:00:00 GMT</pubDate>
-      <dc:creator>Dewey Golf Carts</dc:creator>
+      <dc:creator>Dewey Beach Golf Carts</dc:creator>
       <category>Service Area</category>
-      <description>Dewey Golf Carts now provides comprehensive electric golf cart sales, rentals, and service throughout all 25 Sussex County Delaware municipalities from Dewey Beach to Georgetown.</description>
+      <description>Dewey Beach Golf Carts now provides comprehensive electric golf cart sales, rentals, and service throughout all 25 Sussex County Delaware municipalities from Dewey Beach to Georgetown.</description>
       <content:encoded><![CDATA[
         <h2>Complete Sussex County Coverage</h2>
         <p>We're proud to announce complete coverage of Sussex County Delaware with golf cart sales, rentals, and service for all 25 municipalities.</p>
@@ -64,12 +64,12 @@
       <link>https://deweygolfcarts.com/inventory</link>
       <guid isPermaLink="true">https://deweygolfcarts.com/inventory-2025</guid>
       <pubDate>Mon, 30 Sep 2025 00:00:00 GMT</pubDate>
-      <dc:creator>Dewey Golf Carts</dc:creator>
+      <dc:creator>Dewey Beach Golf Carts</dc:creator>
       <category>Inventory</category>
       <description>Browse our complete selection of DENAGO and EVOLUTION electric golf carts with models ranging from $6,995 to $18,995. Sussex County Delaware's largest inventory.</description>
       <content:encoded><![CDATA[
         <h2>Complete Electric Golf Cart Inventory</h2>
-        <p>Dewey Golf Carts features the largest DENAGO and EVOLUTION inventory in Sussex County Delaware.</p>
+        <p>Dewey Beach Golf Carts features the largest DENAGO and EVOLUTION inventory in Sussex County Delaware.</p>
         <h3>DENAGO Models</h3>
         <ul>
           <li>EV CITY - Street-legal LSV, $15,000</li>
@@ -93,12 +93,12 @@
       <link>https://deweygolfcarts.com/rentals</link>
       <guid isPermaLink="true">https://deweygolfcarts.com/rentals-2025</guid>
       <pubDate>Mon, 30 Sep 2025 00:00:00 GMT</pubDate>
-      <dc:creator>Dewey Golf Carts</dc:creator>
+      <dc:creator>Dewey Beach Golf Carts</dc:creator>
       <category>Rentals</category>
       <description>Rent electric golf carts for your beach vacation. Daily rates from $150, weekly from $800, seasonal packages available. Free delivery in Sussex County.</description>
       <content:encoded><![CDATA[
         <h2>Beach Golf Cart Rentals</h2>
-        <p>Make your beach vacation easier with golf cart rentals from Dewey Golf Carts.</p>
+        <p>Make your beach vacation easier with golf cart rentals from Dewey Beach Golf Carts.</p>
         <h3>Rental Rates</h3>
         <ul>
           <li>Daily: $150-$300</li>

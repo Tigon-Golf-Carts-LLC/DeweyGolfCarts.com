@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Advertising Authorization File
+# Dewey Beach Golf Carts - Advertising Authorization File
 # Authorized Digital Sellers & Advertising Networks
 
 # ============================================
@@ -11,7 +11,7 @@
 # ============================================
 # BUSINESS INFORMATION
 # ============================================
-# Publisher: Dewey Golf Carts
+# Publisher: Dewey Beach Golf Carts
 # Website: deweygolfcarts.com
 # Contact: info@deweygolfcarts.com
 # Location: Dewey Beach, Sussex County, Delaware
@@ -257,4 +257,4 @@
 
 # Last Updated: 2025-09-30
 # Contact: info@deweygolfcarts.com
-# © 2024 Dewey Golf Carts LLC
+# © 2024 Dewey Beach Golf Carts LLC

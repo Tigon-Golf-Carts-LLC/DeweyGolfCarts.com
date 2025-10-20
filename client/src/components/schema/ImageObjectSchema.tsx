@@ -28,9 +28,9 @@ export default function ImageObjectSchema({
   contentUrl,
   thumbnailUrl,
   caption,
-  copyrightHolder = "Dewey Golf Carts",
-  creditText = "Photo by Dewey Golf Carts",
-  creator = "Dewey Golf Carts",
+  copyrightHolder = "Dewey Beach Golf Carts",
+  creditText = "Photo by Dewey Beach Golf Carts",
+  creator = "Dewey Beach Golf Carts",
   datePublished = new Date().toISOString().split('T')[0],
   license = "https://deweygolfcarts.com/policies/terms-conditions",
   acquireLicensePage = "https://deweygolfcarts.com/contact"

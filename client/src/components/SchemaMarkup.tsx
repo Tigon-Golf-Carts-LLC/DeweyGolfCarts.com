@@ -15,7 +15,7 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Dewey Golf Carts",
+  "name": "Dewey Beach Golf Carts",
   "alternateName": "DGC",
   "description": "Premier golf cart dealer in Sussex County, Delaware specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
   "url": "https://deweygolfcarts.com",
@@ -88,7 +88,7 @@ export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "@id": "https://deweygolfcarts.com/#localbusiness",
-  "name": "Dewey Golf Carts",
+  "name": "Dewey Beach Golf Carts",
   "description": "Premier golf cart dealer serving all 25 Sussex County municipalities with electric vehicle sales, service, and rentals.",
   "url": "https://deweygolfcarts.com",
   "telephone": "1-844-844-6638",
@@ -147,8 +147,8 @@ export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
   "@id": "https://deweygolfcarts.com/#website",
-  "name": "Dewey Golf Carts",
-  "description": "Official website for Dewey Golf Carts - Sussex County Delaware's premier electric golf cart dealer",
+  "name": "Dewey Beach Golf Carts",
+  "description": "Official website for Dewey Beach Golf Carts - Sussex County Delaware's premier electric golf cart dealer",
   "url": "https://deweygolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
@@ -160,7 +160,7 @@ export const generateWebsiteSchema = () => ({
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Dewey Golf Carts"
+    "name": "Dewey Beach Golf Carts"
   }
 });
 
@@ -194,7 +194,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Dewey Golf Carts",
+      "name": "Dewey Beach Golf Carts",
       "telephone": "1-844-844-6638",
       "email": "info@deweygolfcarts.com"
     },
@@ -242,7 +242,7 @@ export const generateServiceSchema = () => ({
   "description": "Comprehensive golf cart sales, service, repair, and rental services in Sussex County, Delaware",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Dewey Golf Carts"
+    "name": "Dewey Beach Golf Carts"
   },
   "areaServed": {
     "@type": "State",
@@ -311,12 +311,12 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Dewey Golf Carts",
-  "description": "Get in touch with Dewey Golf Carts for sales, service, rentals, and support",
+  "name": "Contact Dewey Beach Golf Carts",
+  "description": "Get in touch with Dewey Beach Golf Carts for sales, service, rentals, and support",
   "url": "https://deweygolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Dewey Golf Carts",
+    "name": "Dewey Beach Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -343,7 +343,7 @@ export const generateTownPageSchema = (townName: string) => ({
   "url": `https://deweygolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Dewey Golf Carts",
+    "name": "Dewey Beach Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,

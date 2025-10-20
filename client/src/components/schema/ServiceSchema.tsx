@@ -18,7 +18,7 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Dewey Golf Carts",
+  provider = "Dewey Beach Golf Carts",
   areaServed = "Luzerne County, PA",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []

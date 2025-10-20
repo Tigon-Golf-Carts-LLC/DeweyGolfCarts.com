@@ -8,7 +8,7 @@ interface WebsiteSchemaProps {
 
 export default function WebsiteSchema({ 
   url = "https://deweygolfcarts.com",
-  name = "Dewey Golf Carts",
+  name = "Dewey Beach Golf Carts",
   description = "Premier golf cart dealership in Sussex County, Delaware"
 }: WebsiteSchemaProps) {
   useEffect(() => {
@@ -20,7 +20,7 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Dewey Golf Carts",
+        "name": "Dewey Beach Golf Carts",
         "logo": {
           "@type": "ImageObject",
           "url": "https://deweygolfcarts.com/logo.png",

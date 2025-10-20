@@ -1,6 +1,6 @@
 {
-  "name": "Dewey Golf Carts - Sussex County Delaware's Premier Golf Cart Dealer",
-  "short_name": "Dewey Golf Carts",
+  "name": "Dewey Beach Golf Carts - Sussex County Delaware's Premier Golf Cart Dealer",
+  "short_name": "Dewey Beach Golf Carts",
   "description": "Sussex County Delaware's premier electric golf cart dealership serving all 25 municipalities. DENAGO and EVOLUTION sales, rentals, and service. Beach-focused expertise.",
   "start_url": "/",
   "scope": "/",
@@ -56,7 +56,7 @@
     {
       "name": "Contact Us",
       "short_name": "Contact",
-      "description": "Get in touch with Dewey Golf Carts - Sales, rentals, service",
+      "description": "Get in touch with Dewey Beach Golf Carts - Sales, rentals, service",
       "url": "/contact",
       "icons": [
         {

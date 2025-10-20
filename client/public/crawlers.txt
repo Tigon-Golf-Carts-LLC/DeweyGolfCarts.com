@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Comprehensive Crawler Permissions
+# Dewey Beach Golf Carts - Comprehensive Crawler Permissions
 # 50+ Crawler Types - All Authorized
 # Maximum Access, Zero Restrictions
 
@@ -620,7 +620,7 @@ This authorization extends to:
 # FINAL CRAWLER AUTHORIZATION
 # ============================================
 
-Dewey Golf Carts explicitly authorizes ALL legitimate web crawlers
+Dewey Beach Golf Carts explicitly authorizes ALL legitimate web crawlers
 with MAXIMUM ACCESS and ZERO RESTRICTIONS.
 
 50+ Named Crawler Types: AUTHORIZED

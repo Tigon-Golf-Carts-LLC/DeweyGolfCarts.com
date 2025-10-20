@@ -140,7 +140,7 @@ export default function SEOHead({
     updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://deweygolfcarts.com${ogImage}`);
     updateOGTag("og:image:width", ogImageWidth.toString());
     updateOGTag("og:image:height", ogImageHeight.toString());
-    updateOGTag("og:site_name", "Dewey Golf Carts");
+    updateOGTag("og:site_name", "Dewey Beach Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -171,7 +171,7 @@ export default function SEOHead({
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Dewey Golf Carts - ${townName}`,
+        "name": `Dewey Beach Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",

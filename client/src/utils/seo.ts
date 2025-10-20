@@ -46,7 +46,7 @@ export function extractPageTitle(config: PageSEOConfig): string {
     return convertFileNameToTitle(config.fileName);
   }
   
-  return "Dewey Golf Carts - Premier Electric Golf Cart Dealership";
+  return "Dewey Beach Golf Carts - Premier Electric Golf Cart Dealership";
 }
 
 // Convert string to Title Case

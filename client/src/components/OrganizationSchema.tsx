@@ -9,7 +9,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Dewey Golf Carts",
+      "name": "Dewey Beach Golf Carts",
       "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Dewey Beach, Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
       "url": "https://deweygolfcarts.com",
       "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
