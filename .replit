@@ -46,5 +46,9 @@ externalPort = 3000
 localPort = 42837
 externalPort = 3001
 
+[[ports]]
+localPort = 43929
+externalPort = 3002
+
 [agent]
 integrations = ["javascript_google_analytics==1.0.0"]
