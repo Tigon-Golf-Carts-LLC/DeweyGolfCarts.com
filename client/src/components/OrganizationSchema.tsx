@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Rehoboth Golf Carts",
-      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
-      "url": "https://rehobothgolfcarts.com",
-      "logo": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-      "image": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+      "name": "Dewey Golf Carts",
+      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Dewey Beach, Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
+      "url": "https://deweygolfcarts.com",
+      "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "image": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "telephone": "1-844-844-6638",
-      "email": "info@rehobothgolfcarts.com",
+      "email": "info@deweygolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Rehoboth Beach",
+        "streetAddress": "2204 Coastal Hwy",
+        "addressLocality": "Dewey Beach",
         "addressRegion": "DE",
         "postalCode": "19971",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "38.7215",
-        "longitude": "-75.0760"
+        "latitude": "38.6928",
+        "longitude": "-75.0713"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/montcogolfcarts",
-        "https://www.instagram.com/montcogolfcarts",
-        "https://www.linkedin.com/company/montcogolfcarts"
+        "https://www.facebook.com/deweygolfcarts",
+        "https://www.instagram.com/deweygolfcarts",
+        "https://twitter.com/deweygolfcarts"
       ]
     };
 

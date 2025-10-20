@@ -7,7 +7,7 @@
 # ============================================
 
 Business Name: Dewey Golf Carts
-Address: Dewey Beach, Delaware 19971
+Address: 2204 Coastal Hwy, Dewey Beach, Delaware 19971
 County: Sussex County
 State: Delaware
 Country: United States

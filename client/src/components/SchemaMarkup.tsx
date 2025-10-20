@@ -27,9 +27,11 @@ export const generateOrganizationSchema = () => ({
   "email": "info@deweygolfcarts.com",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "2204 Coastal Hwy",
     "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Sussex County"
+    "addressLocality": "Dewey Beach",
+    "postalCode": "19971"
   },
   "areaServed": {
     "@type": "State",
@@ -49,8 +51,9 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/carbongolfcarts",
-    "https://www.instagram.com/carbongolfcarts"
+    "https://www.facebook.com/deweygolfcarts",
+    "https://www.instagram.com/deweygolfcarts",
+    "https://twitter.com/deweygolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -99,9 +102,11 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "2204 Coastal Hwy",
     "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Sussex County"
+    "addressLocality": "Dewey Beach",
+    "postalCode": "19971"
   },
   "geo": {
     "@type": "GeoCoordinates",

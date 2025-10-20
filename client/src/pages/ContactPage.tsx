@@ -75,7 +75,7 @@ export default function ContactPage() {
     {
       icon: MapPin,
       label: "Dewey Golf Carts - Main Location",
-      value: "Coastal Highway, Dewey Beach, DE 19971",
+      value: "2204 Coastal Hwy, Dewey Beach, DE 19971",
       phone: "1-844-844-6638",
     },
     {

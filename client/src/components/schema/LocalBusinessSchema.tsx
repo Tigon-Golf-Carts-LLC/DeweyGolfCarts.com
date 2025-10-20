@@ -27,7 +27,7 @@ export default function LocalBusinessSchema({
   name = "Dewey Golf Carts",
   description = "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "Dewey Beach",
+    streetAddress: "2204 Coastal Hwy",
     addressLocality: "Dewey Beach",
     addressRegion: "DE",
     postalCode: "19971",

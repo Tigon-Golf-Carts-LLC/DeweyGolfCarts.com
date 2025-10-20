@@ -170,10 +170,10 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
         description="Premier electric golf cart dealership serving Sussex County, Delaware with sales, service, rentals, and financing"
         url="https://deweygolfcarts.com"
         address={{
-          streetAddress: "Various Locations",
-          addressLocality: "Lackawanna County",
-          addressRegion: "PA",
-          postalCode: "18101",
+          streetAddress: "2204 Coastal Hwy",
+          addressLocality: "Dewey Beach",
+          addressRegion: "DE",
+          postalCode: "19971",
           addressCountry: "US"
         }}
         telephone="1-844-844-6638"
@@ -347,7 +347,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               },
               {
                 question: "Do you provide delivery service?",
-                answer: "Yes, we provide delivery service throughout Lackawanna County and surrounding areas in Pennsylvania."
+                answer: "Yes, we provide delivery service throughout Sussex County and surrounding areas in Delaware."
               }
             ]}
           />
@@ -368,7 +368,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             description={`Golf cart sales and service in ${locationName} ${locationType}, Sussex County, Delaware`}
             address={{
               addressLocality: locationName,
-              addressRegion: "PA",
+              addressRegion: "DE",
               addressCountry: "US"
             }}
             geo={locationLatitude && locationLongitude ? {
@@ -378,7 +378,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             telephone="1-844-844-6638"
             url={url}
             containedInPlace={{
-              name: "Lackawanna County",
+              name: "Sussex County",
               type: "AdministrativeArea"
             }}
           />
@@ -392,10 +392,10 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             description={`Premier golf cart dealership serving ${locationName} ${locationType} and surrounding areas`}
             url={url}
             address={{
-              streetAddress: "Service Area",
-              addressLocality: locationName,
-              addressRegion: "PA",
-              postalCode: "18000",
+              streetAddress: "2204 Coastal Hwy",
+              addressLocality: "Dewey Beach",
+              addressRegion: "DE",
+              postalCode: "19971",
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
@@ -420,10 +420,10 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             description={`Professional golf cart rental services in ${locationName} ${locationType}, Sussex County, Delaware`}
             url={url}
             address={{
-              streetAddress: "Service Area",
-              addressLocality: locationName,
-              addressRegion: "PA",
-              postalCode: "18000",
+              streetAddress: "2204 Coastal Hwy",
+              addressLocality: "Dewey Beach",
+              addressRegion: "DE",
+              postalCode: "19971",
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
@@ -432,7 +432,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
             rentalPolicies={[
               { type: "Daily Rental", description: "4-Seater from $245/day, 6-Seater from $295/day, Utility from $245/day" },
-              { type: "Delivery", description: "Professional delivery within Lackawanna County" },
+              { type: "Delivery", description: "Professional delivery within Sussex County Delaware" },
               { type: "Insurance", description: "Full coverage included with all rentals" }
             ]}
           />
