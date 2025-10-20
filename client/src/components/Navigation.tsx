@@ -44,7 +44,7 @@ export default function Navigation() {
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DEWEY<br />
+                  DEWEY BEACH<br />
                   GOLF CARTS
                 </div>
               </div>
